@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Wander the world",
+  "themeClue": "Plants, pots, and soil",
   "grid": [
     [
-      "R",
-      "I",
-      "F",
-      "K",
-      "I",
-      "H",
-      "T",
-      "D"
-    ],
-    [
-      "E",
-      "J",
-      "O",
-      "P",
-      "I",
-      "S",
-      "R",
-      "A"
-    ],
-    [
-      "N",
-      "R",
-      "U",
+      "A",
+      "G",
       "M",
-      "N",
-      "P",
-      "I",
-      "O"
-    ],
-    [
-      "E",
-      "Y",
-      "E",
-      "A",
-      "G",
-      "R",
-      "E",
-      "R"
-    ],
-    [
-      "N",
-      "G",
-      "X",
-      "C",
-      "U",
-      "D",
-      "B",
-      "A"
-    ],
-    [
-      "R",
-      "I",
-      "P",
-      "T",
-      "V",
-      "A",
-      "A",
-      "C"
-    ],
-    [
+      "O",
       "O",
       "L",
+      "E",
+      "L"
+    ],
+    [
+      "E",
+      "L",
+      "T",
+      "P",
+      "C",
+      "W",
+      "F",
+      "B"
+    ],
+    [
+      "L",
+      "I",
+      "R",
+      "O",
+      "D",
+      "E",
+      "A",
+      "E"
+    ],
+    [
       "N",
       "E",
-      "K",
-      "C",
       "P",
-      "K"
+      "S",
+      "E",
+      "R",
+      "T",
+      "G"
+    ],
+    [
+      "U",
+      "R",
+      "G",
+      "T",
+      "B",
+      "V",
+      "E",
+      "N"
+    ],
+    [
+      "L",
+      "I",
+      "N",
+      "S",
+      "E",
+      "O",
+      "H",
+      "E"
+    ],
+    [
+      "D",
+      "E",
+      "E",
+      "S",
+      "U",
+      "G",
+      "R",
+      "E"
     ]
   ],
   "answers": [
-    "BACKPACK",
-    "ADVENTURE",
-    "ROADTRIPS",
-    "HIKING",
-    "CAMPFIRE",
-    "JOURNEY",
-    "EXPLORING"
+    "GREENHOUSE",
+    "VEGETABLE",
+    "FLOWERBED",
+    "COMPOST",
+    "SEEDLING",
+    "PRUNER",
+    "TILLAGE"
   ],
-  "spangram": "BACKPACK"
+  "spangram": "GREENHOUSE"
 };

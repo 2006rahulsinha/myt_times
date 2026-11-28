@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "MODES OF TRANSPORT",
+      "name": "DIGGING TOOLS",
       "color": "yellow",
       "words": [
-        "AIRPLANE",
-        "TRAIN",
-        "SAILBOAT",
-        "MOTORBIKE"
+        "SPADE",
+        "GARDEN FORK",
+        "TROWEL",
+        "CULTIVATOR"
       ]
     },
     {
-      "name": "FAMOUS TRAILS",
+      "name": "SOIL AMENDMENTS",
       "color": "green",
       "words": [
-        "INCA TRAIL",
-        "SILK ROAD",
-        "APPALACHIAN TRAIL",
-        "CAMINO DE SANTIAGO"
+        "COMPOST",
+        "PEAT MOSS",
+        "PERLITE",
+        "VERMICULITE"
       ]
     },
     {
-      "name": "ADVENTURE SPORTS",
+      "name": "GARDEN PESTS",
       "color": "blue",
       "words": [
-        "ROCK CLIMBING",
-        "WHITEWATER RAFTING",
-        "PARAGLIDING",
-        "BUNGEE JUMPING"
+        "APHIDS",
+        "SLUGS",
+        "CUTWORMS",
+        "CABBAGE MOTH"
       ]
     },
     {
-      "name": "TRAVEL DOCUMENTS",
+      "name": "POLLINATOR FLOWERS",
       "color": "purple",
       "words": [
-        "PASSPORT",
-        "VISA",
-        "TRAVEL INSURANCE",
-        "ITINERARY"
+        "LAVENDER",
+        "SUNFLOWER",
+        "MARIGOLD",
+        "BORAGE"
       ]
     }
   ]
