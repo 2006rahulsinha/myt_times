@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Plants, pots, and soil",
+  "themeClue": "Wild strands of nature",
   "grid": [
     [
-      "A",
-      "G",
+      "F",
+      "E",
+      "F",
+      "I",
+      "L",
+      "D",
+      "L",
+      "I"
+    ],
+    [
+      "O",
+      "E",
+      "S",
+      "T",
       "M",
       "O",
-      "O",
-      "L",
-      "E",
-      "L"
+      "U",
+      "W"
     ],
     [
-      "E",
-      "L",
-      "T",
-      "P",
-      "C",
-      "W",
-      "F",
-      "B"
-    ],
-    [
-      "L",
-      "I",
       "R",
-      "O",
-      "D",
-      "E",
+      "L",
+      "B",
+      "T",
+      "L",
       "A",
-      "E"
-    ],
-    [
-      "N",
-      "E",
-      "P",
-      "S",
-      "E",
-      "R",
       "T",
-      "G"
+      "N"
     ],
     [
       "U",
-      "R",
-      "G",
-      "T",
       "B",
-      "V",
+      "I",
+      "L",
+      "I",
+      "L",
+      "F",
+      "A"
+    ],
+    [
+      "E",
+      "E",
+      "T",
+      "R",
+      "O",
+      "D",
+      "R",
+      "I"
+    ],
+    [
+      "Y",
+      "R",
+      "T",
+      "D",
+      "O",
+      "E",
       "E",
       "N"
     ],
     [
       "L",
-      "I",
-      "N",
-      "S",
-      "E",
-      "O",
-      "H",
-      "E"
-    ],
-    [
-      "D",
-      "E",
-      "E",
-      "S",
+      "F",
       "U",
-      "G",
-      "R",
-      "E"
+      "B",
+      "P",
+      "T",
+      "A",
+      "W"
     ]
   ],
   "answers": [
-    "GREENHOUSE",
-    "VEGETABLE",
-    "FLOWERBED",
-    "COMPOST",
-    "SEEDLING",
-    "PRUNER",
-    "TILLAGE"
+    "WILDLIFE",
+    "FOREST",
+    "MOUNTAIN",
+    "WATERFALL",
+    "TIDEPOOL",
+    "BLUEBIRD",
+    "BUTTERFLY"
   ],
-  "spangram": "GREENHOUSE"
+  "spangram": "WILDLIFE"
 };

@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "DIGGING TOOLS",
+      "name": "BIG CATS",
       "color": "yellow",
       "words": [
-        "SPADE",
-        "GARDEN FORK",
-        "TROWEL",
-        "CULTIVATOR"
+        "LION",
+        "TIGER",
+        "LEOPARD",
+        "CHEETAH"
       ]
     },
     {
-      "name": "SOIL AMENDMENTS",
+      "name": "FOREST TREES",
       "color": "green",
       "words": [
-        "COMPOST",
-        "PEAT MOSS",
-        "PERLITE",
-        "VERMICULITE"
+        "OAK",
+        "PINE",
+        "BIRCH",
+        "REDWOOD"
       ]
     },
     {
-      "name": "GARDEN PESTS",
+      "name": "MIGRATORY BIRDS",
       "color": "blue",
       "words": [
-        "APHIDS",
-        "SLUGS",
-        "CUTWORMS",
-        "CABBAGE MOTH"
+        "SWALLOW",
+        "CRANE",
+        "ARCTIC TERN",
+        "SANDPIPER"
       ]
     },
     {
-      "name": "POLLINATOR FLOWERS",
+      "name": "MARINE MAMMALS",
       "color": "purple",
       "words": [
-        "LAVENDER",
-        "SUNFLOWER",
-        "MARIGOLD",
-        "BORAGE"
+        "DOLPHIN",
+        "WHALE",
+        "SEAL",
+        "MANATEE"
       ]
     }
   ]
