@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "BIG CATS",
+      "name": "GALAXY TYPES",
       "color": "yellow",
       "words": [
-        "LION",
-        "TIGER",
-        "LEOPARD",
-        "CHEETAH"
+        "SPIRAL",
+        "ELLIPTICAL",
+        "IRREGULAR",
+        "LENTICULAR"
       ]
     },
     {
-      "name": "FOREST TREES",
+      "name": "FAMOUS TELESCOPES",
       "color": "green",
       "words": [
-        "OAK",
-        "PINE",
-        "BIRCH",
-        "REDWOOD"
+        "HUBBLE",
+        "JAMES WEBB",
+        "KEPLER",
+        "SPITZER"
       ]
     },
     {
-      "name": "MIGRATORY BIRDS",
+      "name": "JUPITER MOONS",
       "color": "blue",
       "words": [
-        "SWALLOW",
-        "CRANE",
-        "ARCTIC TERN",
-        "SANDPIPER"
+        "IO",
+        "EUROPA",
+        "GANYMEDE",
+        "CALLISTO"
       ]
     },
     {
-      "name": "MARINE MAMMALS",
+      "name": "ROCKET PROPULSION METHODS",
       "color": "purple",
       "words": [
-        "DOLPHIN",
-        "WHALE",
-        "SEAL",
-        "MANATEE"
+        "SOLID FUEL",
+        "LIQUID FUEL",
+        "ION THRUSTER",
+        "NUCLEAR THERMAL"
       ]
     }
   ]

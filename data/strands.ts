@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "Wild strands of nature",
+  "themeClue": "Beyond the stars",
   "grid": [
     [
-      "F",
-      "E",
-      "F",
-      "I",
+      "L",
+      "O",
+      "H",
+      "K",
+      "C",
       "L",
       "D",
-      "L",
       "I"
     ],
     [
-      "O",
+      "E",
       "E",
       "S",
-      "T",
-      "M",
-      "O",
-      "U",
-      "W"
-    ],
-    [
-      "R",
-      "L",
-      "B",
-      "T",
-      "L",
+      "P",
+      "E",
       "A",
-      "T",
-      "N"
+      "B",
+      "O"
     ],
     [
+      "S",
+      "T",
       "U",
-      "B",
-      "I",
-      "L",
-      "I",
-      "L",
-      "F",
+      "A",
+      "N",
+      "R",
+      "R",
       "A"
     ],
     [
+      "A",
       "E",
-      "E",
-      "T",
-      "R",
+      "I",
       "O",
-      "D",
+      "V",
+      "E",
       "R",
-      "I"
+      "L"
     ],
     [
-      "Y",
-      "R",
+      "M",
       "T",
-      "D",
-      "O",
-      "E",
-      "E",
-      "N"
-    ],
-    [
       "L",
-      "F",
-      "U",
-      "B",
-      "P",
+      "L",
       "T",
       "A",
-      "W"
+      "L",
+      "S"
+    ],
+    [
+      "O",
+      "Y",
+      "A",
+      "S",
+      "S",
+      "E",
+      "T",
+      "R"
+    ],
+    [
+      "N",
+      "O",
+      "R",
+      "T",
+      "I",
+      "N",
+      "T",
+      "E"
     ]
   ],
   "answers": [
-    "WILDLIFE",
-    "FOREST",
-    "MOUNTAIN",
-    "WATERFALL",
-    "TIDEPOOL",
-    "BLUEBIRD",
-    "BUTTERFLY"
+    "INTERSTELLAR",
+    "ASTRONOMY",
+    "ASTEROID",
+    "BLACKHOLE",
+    "SATELLITE",
+    "SUPERNOVA"
   ],
-  "spangram": "WILDLIFE"
+  "spangram": "INTERSTELLAR"
 };
