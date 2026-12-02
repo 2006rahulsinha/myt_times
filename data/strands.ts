@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Beyond the stars",
+  "themeClue": "From prep to plate",
   "grid": [
     [
-      "L",
-      "O",
-      "H",
       "K",
-      "C",
-      "L",
-      "D",
-      "I"
-    ],
-    [
-      "E",
-      "E",
-      "S",
-      "P",
-      "E",
-      "A",
-      "B",
-      "O"
-    ],
-    [
-      "S",
-      "T",
-      "U",
-      "A",
-      "N",
-      "R",
-      "R",
-      "A"
-    ],
-    [
-      "A",
-      "E",
-      "I",
       "O",
-      "V",
-      "E",
-      "R",
+      "O",
+      "C",
+      "H",
+      "N",
+      "F",
       "L"
     ],
     [
-      "M",
-      "T",
-      "L",
-      "L",
-      "T",
+      "B",
+      "O",
+      "K",
+      "C",
+      "E",
+      "O",
+      "V",
+      "A"
+    ],
+    [
+      "O",
+      "S",
       "A",
+      "T",
+      "R",
+      "U",
       "L",
+      "D"
+    ],
+    [
+      "S",
+      "M",
+      "R",
+      "I",
+      "F",
+      "E",
+      "S",
+      "E"
+    ],
+    [
+      "I",
+      "D",
+      "I",
+      "K",
+      "R",
+      "S",
+      "G",
       "S"
     ],
     [
-      "O",
-      "Y",
-      "A",
-      "S",
-      "S",
+      "M",
+      "E",
+      "N",
       "E",
       "T",
+      "A",
+      "N",
       "R"
     ],
     [
-      "N",
-      "O",
+      "M",
+      "E",
       "R",
+      "A",
       "T",
-      "I",
-      "N",
-      "T",
-      "E"
+      "L",
+      "O",
+      "A"
     ]
   ],
   "answers": [
-    "INTERSTELLAR",
-    "ASTRONOMY",
-    "ASTEROID",
-    "BLACKHOLE",
-    "SATELLITE",
-    "SUPERNOVA"
+    "COOKBOOKS",
+    "SIMMERED",
+    "MARINATE",
+    "KITCHEN",
+    "FLAVORFUL",
+    "DESSERTS",
+    "GRANOLA"
   ],
-  "spangram": "INTERSTELLAR"
+  "spangram": "COOKBOOKS"
 };

@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "GALAXY TYPES",
+      "name": "HERBS AND SPICES",
       "color": "yellow",
       "words": [
-        "SPIRAL",
-        "ELLIPTICAL",
-        "IRREGULAR",
-        "LENTICULAR"
+        "BASIL",
+        "CUMIN",
+        "PAPRIKA",
+        "THYME"
       ]
     },
     {
-      "name": "FAMOUS TELESCOPES",
+      "name": "COOKING TECHNIQUES",
       "color": "green",
       "words": [
-        "HUBBLE",
-        "JAMES WEBB",
-        "KEPLER",
-        "SPITZER"
+        "SAUTE",
+        "BRAISE",
+        "POACH",
+        "GRILL"
       ]
     },
     {
-      "name": "JUPITER MOONS",
+      "name": "KITCHEN TOOLS",
       "color": "blue",
       "words": [
-        "IO",
-        "EUROPA",
-        "GANYMEDE",
-        "CALLISTO"
+        "WHISK",
+        "SPATULA",
+        "COLANDER",
+        "TONGS"
       ]
     },
     {
-      "name": "ROCKET PROPULSION METHODS",
+      "name": "PASTA SHAPES",
       "color": "purple",
       "words": [
-        "SOLID FUEL",
-        "LIQUID FUEL",
-        "ION THRUSTER",
-        "NUCLEAR THERMAL"
+        "FUSILLI",
+        "RIGATONI",
+        "PENNE",
+        "ORZO"
       ]
     }
   ]
