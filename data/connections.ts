@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "HERBS AND SPICES",
+      "name": "AVENGERS",
       "color": "yellow",
       "words": [
-        "BASIL",
-        "CUMIN",
-        "PAPRIKA",
-        "THYME"
+        "IRONMAN",
+        "CAPTAINAMERICA",
+        "THOR",
+        "HULK"
       ]
     },
     {
-      "name": "COOKING TECHNIQUES",
+      "name": "XMEN",
       "color": "green",
       "words": [
-        "SAUTE",
-        "BRAISE",
-        "POACH",
-        "GRILL"
+        "WOLVERINE",
+        "CYCLOPS",
+        "STORM",
+        "PROFESSORX"
       ]
     },
     {
-      "name": "KITCHEN TOOLS",
+      "name": "BATMAN ALLIES",
       "color": "blue",
       "words": [
-        "WHISK",
-        "SPATULA",
-        "COLANDER",
-        "TONGS"
+        "ROBIN",
+        "BATGIRL",
+        "NIGHTWING",
+        "ALFRED"
       ]
     },
     {
-      "name": "PASTA SHAPES",
+      "name": "SECRET IDENTITIES",
       "color": "purple",
       "words": [
-        "FUSILLI",
-        "RIGATONI",
-        "PENNE",
-        "ORZO"
+        "CLARKKENT",
+        "BRUCEWAYNE",
+        "DIANAPRINCE",
+        "PETERPARKER"
       ]
     }
   ]

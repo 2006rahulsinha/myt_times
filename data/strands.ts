@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "From prep to plate",
+  "themeClue": "Heroes in hidden capes",
   "grid": [
     [
-      "K",
-      "O",
-      "O",
-      "C",
-      "H",
-      "N",
-      "F",
-      "L"
-    ],
-    [
-      "B",
-      "O",
-      "K",
-      "C",
       "E",
-      "O",
+      "R",
       "V",
-      "A"
-    ],
-    [
-      "O",
-      "S",
-      "A",
-      "T",
-      "R",
-      "U",
       "L",
-      "D"
+      "A",
+      "D",
+      "E",
+      "K"
+    ],
+    [
+      "V",
+      "I",
+      "I",
+      "N",
+      "I",
+      "K",
+      "C",
+      "I"
+    ],
+    [
+      "A",
+      "G",
+      "T",
+      "S",
+      "S",
+      "R",
+      "C",
+      "H"
     ],
     [
       "S",
-      "M",
-      "R",
-      "I",
-      "F",
       "E",
-      "S",
+      "M",
+      "N",
+      "A",
+      "E",
+      "N",
       "E"
     ],
     [
-      "I",
       "D",
-      "I",
-      "K",
-      "R",
-      "S",
-      "G",
+      "M",
+      "U",
+      "A",
+      "M",
+      "T",
+      "Y",
       "S"
     ],
     [
-      "M",
-      "E",
-      "N",
-      "E",
-      "T",
       "A",
-      "N",
-      "R"
+      "E",
+      "E",
+      "H",
+      "Y",
+      "I",
+      "A",
+      "V"
     ],
     [
       "M",
-      "E",
-      "R",
-      "A",
+      "S",
+      "K",
       "T",
-      "L",
-      "O",
-      "A"
+      "A",
+      "C",
+      "R",
+      "E"
     ]
   ],
   "answers": [
-    "COOKBOOKS",
-    "SIMMERED",
-    "MARINATE",
-    "KITCHEN",
-    "FLAVORFUL",
-    "DESSERTS",
-    "GRANOLA"
+    "MASKEDSAVER",
+    "VIGILANTE",
+    "METAHUMAN",
+    "SIDEKICKS",
+    "ARCHENEMY",
+    "CITYSAVER"
   ],
-  "spangram": "COOKBOOKS"
+  "spangram": "MASKEDSAVER"
 };
