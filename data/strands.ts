@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Heroes in hidden capes",
+  "themeClue": "Divine tales woven",
   "grid": [
     [
-      "E",
-      "R",
-      "V",
-      "L",
-      "A",
-      "D",
-      "E",
-      "K"
-    ],
-    [
-      "V",
+      "H",
       "I",
-      "I",
-      "N",
-      "I",
-      "K",
       "C",
-      "I"
-    ],
-    [
-      "A",
-      "G",
-      "T",
-      "S",
-      "S",
+      "P",
       "R",
-      "C",
+      "O",
+      "P",
       "H"
     ],
     [
-      "S",
-      "E",
+      "T",
+      "I",
       "M",
-      "N",
-      "A",
       "E",
       "N",
+      "D",
+      "T",
       "E"
     ],
     [
-      "D",
-      "M",
-      "U",
-      "A",
-      "M",
-      "T",
       "Y",
-      "S"
-    ],
-    [
-      "A",
-      "E",
-      "E",
-      "H",
-      "Y",
-      "I",
-      "A",
-      "V"
-    ],
-    [
-      "M",
       "S",
-      "K",
-      "T",
+      "G",
       "A",
       "C",
       "R",
-      "E"
+      "A",
+      "P"
+    ],
+    [
+      "M",
+      "E",
+      "L",
+      "R",
+      "E",
+      "I",
+      "Y",
+      "A"
+    ],
+    [
+      "I",
+      "L",
+      "S",
+      "D",
+      "C",
+      "H",
+      "M",
+      "N"
+    ],
+    [
+      "L",
+      "F",
+      "E",
+      "A",
+      "T",
+      "Y",
+      "O",
+      "T"
+    ],
+    [
+      "R",
+      "E",
+      "T",
+      "F",
+      "A",
+      "N",
+      "E",
+      "H"
     ]
   ],
   "answers": [
-    "MASKEDSAVER",
-    "VIGILANTE",
-    "METAHUMAN",
-    "SIDEKICKS",
-    "ARCHENEMY",
-    "CITYSAVER"
+    "MYTHICISM",
+    "PROPHET",
+    "PANTHEON",
+    "AFTERLIFE",
+    "LEGENDARY",
+    "MYTHICAL",
+    "SACRED"
   ],
-  "spangram": "MASKEDSAVER"
+  "spangram": "MYTHICISM"
 };

@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "AVENGERS",
+      "name": "GREEK OLYMPIANS",
       "color": "yellow",
       "words": [
-        "IRONMAN",
-        "CAPTAINAMERICA",
-        "THOR",
-        "HULK"
+        "ZEUS",
+        "HERA",
+        "POSEIDON",
+        "ATHENA"
       ]
     },
     {
-      "name": "XMEN",
+      "name": "NORSE BEINGS",
       "color": "green",
       "words": [
-        "WOLVERINE",
-        "CYCLOPS",
-        "STORM",
-        "PROFESSORX"
+        "VALKYRIE",
+        "FENRIR",
+        "JORMUNGANDR",
+        "TROLL"
       ]
     },
     {
-      "name": "BATMAN ALLIES",
+      "name": "EGYPTIAN BURIAL",
       "color": "blue",
       "words": [
-        "ROBIN",
-        "BATGIRL",
-        "NIGHTWING",
-        "ALFRED"
+        "CANOPIC JAR",
+        "SARCOPHAGUS",
+        "MUMMIFICATION",
+        "SHABTI"
       ]
     },
     {
-      "name": "SECRET IDENTITIES",
+      "name": "ROMAN DEITIES",
       "color": "purple",
       "words": [
-        "CLARKKENT",
-        "BRUCEWAYNE",
-        "DIANAPRINCE",
-        "PETERPARKER"
+        "JUPITER",
+        "MARS",
+        "VENUS",
+        "VULCAN"
       ]
     }
   ]
