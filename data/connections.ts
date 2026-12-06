@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "GREEK OLYMPIANS",
+      "name": "CLASSIC AUTHORS",
       "color": "yellow",
       "words": [
-        "ZEUS",
-        "HERA",
-        "POSEIDON",
-        "ATHENA"
+        "DOYLE",
+        "CHRISTIE",
+        "CHANDLER",
+        "POE"
       ]
     },
     {
-      "name": "NORSE BEINGS",
+      "name": "TYPES OF CLUES",
       "color": "green",
       "words": [
-        "VALKYRIE",
-        "FENRIR",
-        "JORMUNGANDR",
-        "TROLL"
+        "FOOTPRINT",
+        "CIPHER",
+        "BLOODSTAIN",
+        "ALIBI"
       ]
     },
     {
-      "name": "EGYPTIAN BURIAL",
+      "name": "FAMOUS DETECTIVES",
       "color": "blue",
       "words": [
-        "CANOPIC JAR",
-        "SARCOPHAGUS",
-        "MUMMIFICATION",
-        "SHABTI"
+        "SHERLOCK",
+        "POIROT",
+        "MARPLE",
+        "SPADE"
       ]
     },
     {
-      "name": "ROMAN DEITIES",
+      "name": "PLOT DEVICES",
       "color": "purple",
       "words": [
-        "JUPITER",
-        "MARS",
-        "VENUS",
-        "VULCAN"
+        "LOCKED ROOM",
+        "RED HERRING",
+        "FALSE CONFESSION",
+        "TWIST ENDING"
       ]
     }
   ]

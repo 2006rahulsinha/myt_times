@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Divine tales woven",
+  "themeClue": "Mystery case clues",
   "grid": [
     [
-      "H",
-      "I",
-      "C",
-      "P",
-      "R",
-      "O",
-      "P",
-      "H"
-    ],
-    [
-      "T",
-      "I",
-      "M",
-      "E",
-      "N",
-      "D",
-      "T",
-      "E"
-    ],
-    [
-      "Y",
-      "S",
       "G",
-      "A",
-      "C",
-      "R",
-      "A",
-      "P"
-    ],
-    [
-      "M",
-      "E",
-      "L",
-      "R",
-      "E",
+      "N",
       "I",
-      "Y",
-      "A"
-    ],
-    [
-      "I",
-      "L",
-      "S",
       "D",
-      "C",
-      "H",
-      "M",
-      "N"
+      "E",
+      "T",
+      "E",
+      "C"
     ],
     [
-      "L",
-      "F",
-      "E",
-      "A",
+      "P",
+      "Z",
+      "Z",
+      "H",
       "T",
-      "Y",
-      "O",
+      "E",
+      "I",
       "T"
     ],
     [
+      "U",
+      "L",
+      "G",
+      "I",
+      "T",
+      "U",
+      "L",
+      "V"
+    ],
+    [
+      "E",
+      "U",
+      "S",
+      "U",
       "R",
+      "N",
+      "S",
+      "E"
+    ],
+    [
+      "F",
       "E",
       "T",
-      "F",
-      "A",
-      "N",
+      "P",
+      "S",
+      "I",
+      "S",
+      "M"
+    ],
+    [
+      "O",
+      "S",
+      "C",
       "E",
-      "H"
+      "P",
+      "E",
+      "E",
+      "Y"
+    ],
+    [
+      "O",
+      "T",
+      "T",
+      "E",
+      "I",
+      "R",
+      "T",
+      "S"
     ]
   ],
   "answers": [
-    "MYTHICISM",
-    "PROPHET",
-    "PANTHEON",
-    "AFTERLIFE",
-    "LEGENDARY",
-    "MYTHICAL",
-    "SACRED"
+    "DETECTIVE",
+    "MYSTERIES",
+    "SLEUTHING",
+    "PUZZLE",
+    "FOOTSTEP",
+    "INTRIGUE",
+    "SUSPECT"
   ],
-  "spangram": "MYTHICISM"
+  "spangram": "DETECTIVE"
 };
