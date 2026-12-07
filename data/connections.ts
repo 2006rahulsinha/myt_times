@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "CLASSIC AUTHORS",
+      "name": "CLASSIC DETECTIVES",
       "color": "yellow",
       "words": [
-        "DOYLE",
-        "CHRISTIE",
-        "CHANDLER",
-        "POE"
+        "SHERLOCK HOLMES",
+        "HERCULE POIROT",
+        "MISS MARPLE",
+        "SAM SPADE"
       ]
     },
     {
-      "name": "TYPES OF CLUES",
+      "name": "MYSTERY TYPES",
       "color": "green",
       "words": [
-        "FOOTPRINT",
-        "CIPHER",
-        "BLOODSTAIN",
-        "ALIBI"
+        "LOCKED ROOM",
+        "WHODUNIT",
+        "COLD CASE",
+        "HEIST"
       ]
     },
     {
-      "name": "FAMOUS DETECTIVES",
+      "name": "DETECTIVE TOOLS",
       "color": "blue",
       "words": [
-        "SHERLOCK",
-        "POIROT",
-        "MARPLE",
-        "SPADE"
+        "MAGNIFYING GLASS",
+        "FINGERPRINT",
+        "SURVEILLANCE",
+        "INTERROGATION"
       ]
     },
     {
-      "name": "PLOT DEVICES",
+      "name": "DETECTIVE TV SHOWS",
       "color": "purple",
       "words": [
-        "LOCKED ROOM",
-        "RED HERRING",
-        "FALSE CONFESSION",
-        "TWIST ENDING"
+        "COLUMBO",
+        "MONK",
+        "VERONICA MARS",
+        "TWIN PEAKS"
       ]
     }
   ]

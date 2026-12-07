@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Mystery case clues",
+  "themeClue": "Hidden clues await",
   "grid": [
     [
-      "G",
-      "N",
-      "I",
-      "D",
-      "E",
+      "O",
+      "M",
       "T",
-      "E",
-      "C"
-    ],
-    [
-      "P",
-      "Z",
-      "Z",
-      "H",
-      "T",
-      "E",
-      "I",
-      "T"
-    ],
-    [
-      "U",
-      "L",
-      "G",
-      "I",
-      "T",
-      "U",
-      "L",
-      "V"
-    ],
-    [
-      "E",
-      "U",
       "S",
-      "U",
-      "R",
-      "N",
-      "S",
+      "V",
+      "I",
+      "C",
       "E"
     ],
     [
+      "T",
+      "I",
+      "S",
+      "E",
+      "Y",
+      "E",
+      "T",
+      "T"
+    ],
+    [
+      "V",
+      "S",
+      "U",
+      "E",
+      "R",
+      "M",
+      "E",
+      "T"
+    ],
+    [
+      "E",
+      "E",
+      "L",
+      "S",
+      "I",
+      "D",
+      "E",
+      "S"
+    ],
+    [
+      "S",
+      "I",
+      "S",
+      "P",
+      "Y",
+      "R",
+      "Y",
+      "N"
+    ],
+    [
+      "A",
+      "E",
       "F",
       "E",
-      "T",
-      "P",
       "S",
-      "I",
-      "S",
-      "M"
+      "M",
+      "G",
+      "I"
     ],
     [
-      "O",
-      "S",
       "C",
-      "E",
-      "P",
-      "E",
-      "E",
-      "Y"
-    ],
-    [
-      "O",
       "T",
-      "T",
+      "C",
+      "L",
       "E",
-      "I",
-      "R",
+      "U",
       "T",
-      "S"
+      "H"
     ]
   ],
   "answers": [
+    "SLEUTHING",
+    "MYSTERY",
     "DETECTIVE",
     "MYSTERIES",
-    "SLEUTHING",
-    "PUZZLE",
-    "FOOTSTEP",
-    "INTRIGUE",
-    "SUSPECT"
+    "MOTIVE",
+    "SUSPECT",
+    "CASEFILES"
   ],
-  "spangram": "DETECTIVE"
+  "spangram": "SLEUTHING"
 };
