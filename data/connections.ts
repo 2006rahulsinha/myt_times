@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "CLASSIC DETECTIVES",
+      "name": "BEACH ACTIVITIES",
       "color": "yellow",
       "words": [
-        "SHERLOCK HOLMES",
-        "HERCULE POIROT",
-        "MISS MARPLE",
-        "SAM SPADE"
+        "SURFING",
+        "VOLLEYBALL",
+        "SANDCASTLE",
+        "SUNBATHING"
       ]
     },
     {
-      "name": "MYSTERY TYPES",
+      "name": "COOL TREATS",
       "color": "green",
       "words": [
-        "LOCKED ROOM",
-        "WHODUNIT",
-        "COLD CASE",
-        "HEIST"
+        "LEMONADE",
+        "ICECREAM",
+        "WATERMELON",
+        "POPSICLE"
       ]
     },
     {
-      "name": "DETECTIVE TOOLS",
+      "name": "SUMMER SOUNDS",
       "color": "blue",
       "words": [
-        "MAGNIFYING GLASS",
-        "FINGERPRINT",
-        "SURVEILLANCE",
-        "INTERROGATION"
+        "REGGAE",
+        "SKA",
+        "TROPICAL HOUSE",
+        "CALYPSO"
       ]
     },
     {
-      "name": "DETECTIVE TV SHOWS",
+      "name": "TROPICAL GETAWAYS",
       "color": "purple",
       "words": [
-        "COLUMBO",
-        "MONK",
-        "VERONICA MARS",
-        "TWIN PEAKS"
+        "HAWAII",
+        "SANTORINI",
+        "MALDIVES",
+        "BALI"
       ]
     }
   ]

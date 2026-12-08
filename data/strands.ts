@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Hidden clues await",
+  "themeClue": "sun sand sea",
   "grid": [
     [
-      "O",
-      "M",
-      "T",
-      "S",
-      "V",
-      "I",
-      "C",
-      "E"
-    ],
-    [
-      "T",
-      "I",
-      "S",
-      "E",
       "Y",
-      "E",
-      "T",
-      "T"
+      "N",
+      "N",
+      "U",
+      "S",
+      "C",
+      "H",
+      "D"
     ],
     [
-      "V",
+      "B",
+      "A",
+      "C",
+      "O",
+      "A",
       "S",
+      "Y",
+      "A"
+    ],
+    [
+      "E",
+      "H",
+      "C",
+      "O",
+      "E",
+      "E",
+      "S",
+      "A"
+    ],
+    [
+      "S",
+      "R",
+      "L",
+      "I",
+      "B",
+      "A",
+      "T",
+      "L"
+    ],
+    [
       "U",
       "E",
-      "R",
-      "M",
-      "E",
-      "T"
+      "W",
+      "P",
+      "C",
+      "N",
+      "U",
+      "S"
     ],
     [
+      "N",
+      "W",
+      "A",
       "E",
-      "E",
+      "O",
+      "G",
       "L",
-      "S",
-      "I",
-      "D",
-      "E",
       "S"
     ],
     [
       "S",
-      "I",
-      "S",
-      "P",
-      "Y",
+      "H",
+      "O",
+      "V",
+      "T",
       "R",
-      "Y",
-      "N"
-    ],
-    [
-      "A",
-      "E",
-      "F",
-      "E",
       "S",
-      "M",
-      "G",
-      "I"
-    ],
-    [
-      "C",
-      "T",
-      "C",
-      "L",
-      "E",
-      "U",
-      "T",
-      "H"
+      "A"
     ]
   ],
   "answers": [
-    "SLEUTHING",
-    "MYSTERY",
-    "DETECTIVE",
-    "MYSTERIES",
-    "MOTIVE",
-    "SUSPECT",
-    "CASEFILES"
+    "SUNNYBEACH",
+    "SUNSHOWER",
+    "COOLWAVE",
+    "TROPIC",
+    "BEACHDAY",
+    "SEASALT",
+    "SUNGLASS"
   ],
-  "spangram": "SLEUTHING"
+  "spangram": "SUNNYBEACH"
 };
