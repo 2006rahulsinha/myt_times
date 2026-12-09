@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "sun sand sea",
+  "themeClue": "Leaves turn gold",
   "grid": [
     [
-      "Y",
+      "H",
+      "A",
+      "R",
+      "V",
+      "C",
+      "R",
+      "M",
+      "S"
+    ],
+    [
+      "S",
+      "D",
+      "T",
+      "E",
+      "P",
+      "I",
       "N",
+      "O"
+    ],
+    [
       "N",
-      "U",
+      "E",
       "S",
       "C",
-      "H",
+      "R",
+      "S",
+      "E",
       "D"
     ],
     [
-      "B",
-      "A",
-      "C",
-      "O",
-      "A",
-      "S",
-      "Y",
-      "A"
-    ],
-    [
-      "E",
-      "H",
-      "C",
-      "O",
-      "E",
-      "E",
-      "S",
-      "A"
-    ],
-    [
-      "S",
       "R",
+      "O",
+      "C",
+      "E",
+      "F",
+      "I",
+      "Q",
+      "S"
+    ],
+    [
+      "E",
+      "S",
+      "A",
+      "A",
       "L",
       "I",
-      "B",
       "A",
-      "T",
-      "L"
+      "U"
     ],
     [
-      "U",
+      "I",
+      "R",
+      "O",
+      "S",
+      "N",
+      "S",
+      "R",
+      "S"
+    ],
+    [
+      "F",
+      "N",
+      "B",
+      "S",
       "E",
-      "W",
       "P",
       "C",
-      "N",
-      "U",
-      "S"
-    ],
-    [
-      "N",
-      "W",
-      "A",
-      "E",
-      "O",
-      "G",
-      "L",
-      "S"
-    ],
-    [
-      "S",
-      "H",
-      "O",
-      "V",
-      "T",
-      "R",
-      "S",
-      "A"
+      "H"
     ]
   ],
   "answers": [
-    "SUNNYBEACH",
-    "SUNSHOWER",
-    "COOLWAVE",
-    "TROPIC",
-    "BEACHDAY",
-    "SEASALT",
-    "SUNGLASS"
+    "LEAFCRISP",
+    "CRIMSONED",
+    "SQUASH",
+    "CRISPNESS",
+    "BONFIRES",
+    "ACORNS",
+    "HARVESTED"
   ],
-  "spangram": "SUNNYBEACH"
+  "spangram": "LEAFCRISP"
 };

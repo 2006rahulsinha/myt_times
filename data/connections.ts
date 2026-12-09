@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "BEACH ACTIVITIES",
+      "name": "SEASONAL PRODUCE",
       "color": "yellow",
       "words": [
-        "SURFING",
-        "VOLLEYBALL",
-        "SANDCASTLE",
-        "SUNBATHING"
+        "PUMPKIN",
+        "APPLE",
+        "SQUASH",
+        "CRANBERRY"
       ]
     },
     {
-      "name": "COOL TREATS",
+      "name": "AUTUMN ACTIVITIES",
       "color": "green",
       "words": [
-        "LEMONADE",
-        "ICECREAM",
-        "WATERMELON",
-        "POPSICLE"
+        "HAYRIDE",
+        "LEAF PEEPING",
+        "CORN MAZE",
+        "CIDER TASTING"
       ]
     },
     {
-      "name": "SUMMER SOUNDS",
+      "name": "WEATHER PHENOMENA",
       "color": "blue",
       "words": [
-        "REGGAE",
-        "SKA",
-        "TROPICAL HOUSE",
-        "CALYPSO"
+        "CHILL",
+        "FOG",
+        "GUST",
+        "FROST"
       ]
     },
     {
-      "name": "TROPICAL GETAWAYS",
+      "name": "FESTIVE TRADITIONS",
       "color": "purple",
       "words": [
-        "HAWAII",
-        "SANTORINI",
-        "MALDIVES",
-        "BALI"
+        "THANKSGIVING",
+        "HALLOWEEN",
+        "BONFIRE",
+        "HARVEST MOON"
       ]
     }
   ]
