@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "Leaves turn gold",
+  "themeClue": "Love's tangled threads",
   "grid": [
     [
-      "H",
       "A",
-      "R",
-      "V",
-      "C",
-      "R",
-      "M",
-      "S"
-    ],
-    [
-      "S",
-      "D",
       "T",
-      "E",
-      "P",
-      "I",
-      "N",
-      "O"
-    ],
-    [
-      "N",
-      "E",
-      "S",
-      "C",
       "R",
-      "S",
-      "E",
+      "T",
+      "H",
+      "P",
+      "H",
       "D"
     ],
     [
-      "R",
-      "O",
-      "C",
+      "U",
       "E",
-      "F",
+      "U",
+      "S",
       "I",
-      "Q",
+      "E",
+      "E",
       "S"
     ],
     [
-      "E",
-      "S",
-      "A",
-      "A",
-      "L",
-      "I",
-      "A",
-      "U"
-    ],
-    [
-      "I",
-      "R",
+      "T",
+      "C",
       "O",
-      "S",
+      "O",
+      "I",
       "N",
-      "S",
-      "R",
-      "S"
+      "A",
+      "I"
     ],
     [
       "F",
+      "A",
       "N",
-      "B",
-      "S",
+      "F",
+      "F",
+      "T",
+      "R",
+      "M"
+    ],
+    [
+      "I",
+      "N",
+      "A",
+      "A",
       "E",
-      "P",
       "C",
-      "H"
+      "E",
+      "O"
+    ],
+    [
+      "C",
+      "I",
+      "A",
+      "T",
+      "R",
+      "H",
+      "C",
+      "R"
+    ],
+    [
+      "T",
+      "N",
+      "M",
+      "O",
+      "E",
+      "G",
+      "N",
+      "I"
     ]
   ],
   "answers": [
-    "LEAFCRISP",
-    "CRIMSONED",
-    "SQUASH",
-    "CRISPNESS",
-    "BONFIRES",
-    "ACORNS",
-    "HARVESTED"
+    "AFFECTIONATE",
+    "ROMANTIC",
+    "INFATUATE",
+    "COURTSHIP",
+    "ENAMORING",
+    "CHERISHED"
   ],
-  "spangram": "LEAFCRISP"
+  "spangram": "AFFECTIONATE"
 };

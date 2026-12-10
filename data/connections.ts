@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "SEASONAL PRODUCE",
+      "name": "TYPES OF KISSES",
       "color": "yellow",
       "words": [
-        "PUMPKIN",
-        "APPLE",
-        "SQUASH",
-        "CRANBERRY"
+        "PECK",
+        "SMOOCH",
+        "BUSS",
+        "LIPLOCK"
       ]
     },
     {
-      "name": "AUTUMN ACTIVITIES",
+      "name": "ROMANTIC FILMS",
       "color": "green",
       "words": [
-        "HAYRIDE",
-        "LEAF PEEPING",
-        "CORN MAZE",
-        "CIDER TASTING"
+        "CASABLANCA",
+        "TITANIC",
+        "AMELIE",
+        "NOTTING HILL"
       ]
     },
     {
-      "name": "WEATHER PHENOMENA",
+      "name": "VALENTINE SYMBOLS",
       "color": "blue",
       "words": [
-        "CHILL",
-        "FOG",
-        "GUST",
-        "FROST"
+        "HEART",
+        "ROSE",
+        "CUPID",
+        "CHOCOLATE"
       ]
     },
     {
-      "name": "FESTIVE TRADITIONS",
+      "name": "CLASSIC LOVERS",
       "color": "purple",
       "words": [
-        "THANKSGIVING",
-        "HALLOWEEN",
-        "BONFIRE",
-        "HARVEST MOON"
+        "ROMEO",
+        "JULIET",
+        "TRISTAN",
+        "ISOLDE"
       ]
     }
   ]
