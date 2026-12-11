@@ -1,84 +1,84 @@
 export const strandsData = {
-  "themeClue": "Love's tangled threads",
+  "themeClue": "Explore the galaxy",
   "grid": [
     [
-      "A",
-      "T",
-      "R",
-      "T",
-      "H",
-      "P",
-      "H",
-      "D"
-    ],
-    [
-      "U",
-      "E",
-      "U",
       "S",
-      "I",
-      "E",
-      "E",
-      "S"
-    ],
-    [
-      "T",
-      "C",
+      "M",
+      "L",
+      "D",
+      "M",
       "O",
-      "O",
-      "I",
-      "N",
-      "A",
+      "R",
       "I"
     ],
     [
-      "F",
-      "A",
-      "N",
-      "F",
-      "F",
-      "T",
-      "R",
-      "M"
+      "O",
+      "O",
+      "E",
+      "E",
+      "E",
+      "L",
+      "B",
+      "T"
     ],
     [
-      "I",
-      "N",
-      "A",
-      "A",
-      "E",
+      "S",
       "C",
+      "I",
+      "T",
+      "L",
+      "O",
+      "A",
+      "E"
+    ],
+    [
+      "P",
+      "R",
+      "F",
       "E",
+      "E",
+      "U",
+      "H",
+      "C"
+    ],
+    [
+      "U",
+      "A",
+      "S",
+      "T",
+      "S",
+      "P",
+      "E",
+      "K"
+    ],
+    [
+      "L",
+      "T",
+      "A",
+      "E",
+      "I",
+      "R",
+      "N",
       "O"
     ],
     [
-      "C",
-      "I",
-      "A",
-      "T",
-      "R",
-      "H",
-      "C",
-      "R"
-    ],
-    [
-      "T",
-      "N",
-      "M",
-      "O",
+      "S",
       "E",
-      "G",
-      "N",
-      "I"
+      "S",
+      "T",
+      "L",
+      "L",
+      "V",
+      "A"
     ]
   ],
   "answers": [
-    "AFFECTIONATE",
-    "ROMANTIC",
-    "INFATUATE",
-    "COURTSHIP",
-    "ENAMORING",
-    "CHERISHED"
+    "COSMOSPULSE",
+    "STARFIELD",
+    "METEORITE",
+    "BLACKHOLE",
+    "SATELLITE",
+    "SUPERNOVA"
   ],
-  "spangram": "AFFECTIONATE"
+  "spangram": "COSMOSPULSE"
 };

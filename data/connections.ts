@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "TYPES OF KISSES",
+      "name": "PLANET TYPES",
       "color": "yellow",
       "words": [
-        "PECK",
-        "SMOOCH",
-        "BUSS",
-        "LIPLOCK"
+        "TERRESTRIAL",
+        "GAS GIANT",
+        "ICE GIANT",
+        "DWARF"
       ]
     },
     {
-      "name": "ROMANTIC FILMS",
+      "name": "SPACECRAFT",
       "color": "green",
       "words": [
-        "CASABLANCA",
-        "TITANIC",
-        "AMELIE",
-        "NOTTING HILL"
+        "APOLLO",
+        "SOYUZ",
+        "FALCON",
+        "SHUTTLE"
       ]
     },
     {
-      "name": "VALENTINE SYMBOLS",
+      "name": "ASTRONOMICAL PHENOMENA",
       "color": "blue",
       "words": [
-        "HEART",
-        "ROSE",
-        "CUPID",
-        "CHOCOLATE"
+        "SUPERNOVA",
+        "BLACK HOLE",
+        "NEBULA",
+        "QUASAR"
       ]
     },
     {
-      "name": "CLASSIC LOVERS",
+      "name": "CONSTELLATIONS",
       "color": "purple",
       "words": [
-        "ROMEO",
-        "JULIET",
-        "TRISTAN",
-        "ISOLDE"
+        "ORION",
+        "CASSIOPEIA",
+        "LYRA",
+        "ANDROMEDA"
       ]
     }
   ]
