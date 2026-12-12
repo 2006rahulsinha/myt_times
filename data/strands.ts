@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Explore the galaxy",
+  "themeClue": "Scenic highways and stops",
   "grid": [
     [
-      "S",
-      "M",
       "L",
-      "D",
-      "M",
-      "O",
-      "R",
-      "I"
-    ],
-    [
-      "O",
-      "O",
-      "E",
-      "E",
-      "E",
-      "L",
-      "B",
-      "T"
-    ],
-    [
-      "S",
-      "C",
-      "I",
-      "T",
       "L",
       "O",
       "A",
-      "E"
+      "D",
+      "R",
+      "P",
+      "A"
     ],
     [
-      "P",
+      "O",
+      "B",
       "R",
-      "F",
+      "I",
+      "S",
+      "O",
       "E",
-      "E",
-      "U",
-      "H",
       "C"
     ],
     [
+      "T",
+      "O",
+      "H",
+      "E",
+      "D",
       "U",
-      "A",
       "S",
-      "T",
-      "S",
-      "P",
-      "E",
-      "K"
+      "T"
     ],
     [
-      "L",
-      "T",
       "A",
-      "E",
-      "I",
-      "R",
       "N",
-      "O"
+      "O",
+      "T",
+      "T",
+      "D",
+      "O",
+      "S"
     ],
     [
-      "S",
-      "E",
-      "S",
-      "T",
-      "L",
-      "L",
+      "R",
       "V",
-      "A"
+      "A",
+      "E",
+      "N",
+      "P",
+      "T",
+      "R"
+    ],
+    [
+      "R",
+      "A",
+      "C",
+      "A",
+      "L",
+      "I",
+      "P",
+      "E"
+    ],
+    [
+      "O",
+      "A",
+      "D",
+      "T",
+      "R",
+      "I",
+      "P",
+      "P"
     ]
   ],
   "answers": [
-    "COSMOSPULSE",
-    "STARFIELD",
-    "METEORITE",
-    "BLACKHOLE",
-    "SATELLITE",
-    "SUPERNOVA"
+    "ROADTRIPPER",
+    "PITSTOP",
+    "LANDSCAPE",
+    "ROUTE",
+    "CARAVAN",
+    "TOLLBOOTH",
+    "ROADSIDE"
   ],
-  "spangram": "COSMOSPULSE"
+  "spangram": "ROADTRIPPER"
 };

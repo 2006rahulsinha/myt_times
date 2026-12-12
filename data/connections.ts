@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "PLANET TYPES",
+      "name": "VEHICLE TYPES",
       "color": "yellow",
       "words": [
-        "TERRESTRIAL",
-        "GAS GIANT",
-        "ICE GIANT",
-        "DWARF"
+        "CONVERTIBLE",
+        "RV",
+        "MOTORCYCLE",
+        "PICKUP TRUCK"
       ]
     },
     {
-      "name": "SPACECRAFT",
+      "name": "SNACK STAPLES",
       "color": "green",
       "words": [
-        "APOLLO",
-        "SOYUZ",
-        "FALCON",
-        "SHUTTLE"
+        "TRAIL MIX",
+        "GRANOLA BAR",
+        "BEEF JERKY",
+        "FRUIT LEATHER"
       ]
     },
     {
-      "name": "ASTRONOMICAL PHENOMENA",
+      "name": "SCENIC STOPS",
       "color": "blue",
       "words": [
-        "SUPERNOVA",
-        "BLACK HOLE",
-        "NEBULA",
-        "QUASAR"
+        "MOUNTAIN PASS",
+        "COASTAL HIGHWAY",
+        "DESERT OASIS",
+        "LAKESIDE PICNIC"
       ]
     },
     {
-      "name": "CONSTELLATIONS",
+      "name": "ROADSIDE ATTRACTIONS",
       "color": "purple",
       "words": [
-        "ORION",
-        "CASSIOPEIA",
-        "LYRA",
-        "ANDROMEDA"
+        "GIANT BALLOONS",
+        "OLD WEST GHOST TOWN",
+        "FAMOUS DINER",
+        "VINTAGE GAS STATION"
       ]
     }
   ]
