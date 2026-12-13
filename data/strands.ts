@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Scenic highways and stops",
+  "themeClue": "Celestial strands",
   "grid": [
     [
-      "L",
-      "L",
-      "O",
-      "A",
-      "D",
-      "R",
-      "P",
-      "A"
-    ],
-    [
-      "O",
+      "T",
+      "I",
       "B",
       "R",
-      "I",
-      "S",
       "O",
-      "E",
-      "C"
-    ],
-    [
+      "R",
       "T",
-      "O",
-      "H",
-      "E",
-      "D",
-      "U",
-      "S",
-      "T"
-    ],
-    [
-      "A",
-      "N",
-      "O",
-      "T",
-      "T",
-      "D",
-      "O",
       "S"
     ],
     [
-      "R",
-      "V",
-      "A",
-      "E",
-      "N",
-      "P",
-      "T",
-      "R"
-    ],
-    [
-      "R",
-      "A",
+      "I",
+      "G",
       "C",
-      "A",
-      "L",
-      "I",
-      "P",
-      "E"
+      "O",
+      "M",
+      "D",
+      "O",
+      "A"
     ],
     [
-      "O",
-      "A",
-      "D",
+      "N",
+      "S",
+      "E",
+      "C",
       "T",
-      "R",
+      "E",
+      "L",
+      "N"
+    ],
+    [
+      "H",
       "I",
+      "S",
+      "T",
+      "A",
+      "S",
+      "E",
+      "A"
+    ],
+    [
       "P",
-      "P"
+      "U",
+      "S",
+      "R",
+      "Q",
+      "P",
+      "I",
+      "U"
+    ],
+    [
+      "S",
+      "D",
+      "A",
+      "S",
+      "U",
+      "F",
+      "T",
+      "T"
+    ],
+    [
+      "T",
+      "A",
+      "R",
+      "A",
+      "R",
+      "A",
+      "S",
+      "S"
     ]
   ],
   "answers": [
-    "ROADTRIPPER",
-    "PITSTOP",
-    "LANDSCAPE",
-    "ROUTE",
-    "CARAVAN",
-    "TOLLBOOTH",
-    "ROADSIDE"
+    "ASTRONAUTS",
+    "STARFIELD",
+    "ORBITING",
+    "COMET",
+    "SPACESHIP",
+    "STARDUST",
+    "QUASARS"
   ],
-  "spangram": "ROADTRIPPER"
+  "spangram": "ASTRONAUTS"
 };

@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "VEHICLE TYPES",
+      "name": "SOLAR SYSTEM PLANETS",
       "color": "yellow",
       "words": [
-        "CONVERTIBLE",
-        "RV",
-        "MOTORCYCLE",
-        "PICKUP TRUCK"
+        "MERCURY",
+        "VENUS",
+        "EARTH",
+        "MARS"
       ]
     },
     {
-      "name": "SNACK STAPLES",
+      "name": "TYPES OF STARS",
       "color": "green",
       "words": [
-        "TRAIL MIX",
-        "GRANOLA BAR",
-        "BEEF JERKY",
-        "FRUIT LEATHER"
+        "RED DWARF",
+        "WHITE DWARF",
+        "RED GIANT",
+        "BLUE SUPERGIANT"
       ]
     },
     {
-      "name": "SCENIC STOPS",
+      "name": "FAMOUS SPACECRAFT",
       "color": "blue",
       "words": [
-        "MOUNTAIN PASS",
-        "COASTAL HIGHWAY",
-        "DESERT OASIS",
-        "LAKESIDE PICNIC"
+        "VOYAGER",
+        "APOLLO",
+        "HUBBLE",
+        "CURIOSITY"
       ]
     },
     {
-      "name": "ROADSIDE ATTRACTIONS",
+      "name": "ASTRONOMICAL PHENOMENA",
       "color": "purple",
       "words": [
-        "GIANT BALLOONS",
-        "OLD WEST GHOST TOWN",
-        "FAMOUS DINER",
-        "VINTAGE GAS STATION"
+        "AURORA",
+        "METEOR SHOWER",
+        "SUPERNOVA",
+        "SOLAR FLARE"
       ]
     }
   ]
