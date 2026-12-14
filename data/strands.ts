@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Celestial strands",
+  "themeClue": "Beyond the stars",
   "grid": [
     [
-      "T",
-      "I",
-      "B",
-      "R",
-      "O",
-      "R",
-      "T",
-      "S"
-    ],
-    [
-      "I",
-      "G",
-      "C",
-      "O",
+      "S",
       "M",
-      "D",
-      "O",
-      "A"
+      "A",
+      "X",
+      "T",
+      "E",
+      "E",
+      "L"
     ],
     [
+      "O",
+      "O",
+      "L",
+      "Y",
+      "G",
       "N",
+      "P",
+      "O"
+    ],
+    [
       "S",
       "E",
       "C",
-      "T",
-      "E",
+      "A",
+      "A",
       "L",
-      "N"
-    ],
-    [
       "H",
-      "I",
-      "S",
-      "T",
-      "A",
-      "S",
-      "E",
-      "A"
-    ],
-    [
-      "P",
-      "U",
-      "S",
-      "R",
-      "Q",
-      "P",
-      "I",
-      "U"
-    ],
-    [
-      "S",
-      "D",
-      "A",
-      "S",
-      "U",
-      "F",
-      "T",
       "T"
     ],
     [
+      "S",
+      "A",
+      "E",
+      "A",
+      "C",
+      "K",
+      "E",
+      "E"
+    ],
+    [
+      "S",
+      "D",
+      "T",
+      "B",
+      "L",
+      "O",
+      "M",
+      "E"
+    ],
+    [
+      "T",
+      "I",
+      "S",
+      "I",
+      "R",
+      "D",
+      "L",
+      "I"
+    ],
+    [
+      "E",
+      "R",
+      "O",
+      "S",
       "T",
       "A",
       "R",
-      "A",
-      "R",
-      "A",
-      "S",
-      "S"
+      "F"
     ]
   ],
   "answers": [
-    "ASTRONAUTS",
+    "COSMOSES",
+    "ASTEROIDS",
     "STARFIELD",
-    "ORBITING",
-    "COMET",
-    "SPACESHIP",
-    "STARDUST",
-    "QUASARS"
+    "METEORITE",
+    "BLACKHOLE",
+    "PLANET",
+    "GALAXY"
   ],
-  "spangram": "ASTRONAUTS"
+  "spangram": "COSMOSES"
 };

@@ -1,33 +1,33 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "SOLAR SYSTEM PLANETS",
+      "name": "STAR TYPES",
       "color": "yellow",
       "words": [
-        "MERCURY",
-        "VENUS",
-        "EARTH",
-        "MARS"
+        "RED DWARF",
+        "BLUE GIANT",
+        "NEUTRON STAR",
+        "WHITE DWARF"
       ]
     },
     {
-      "name": "TYPES OF STARS",
+      "name": "SOLAR SYSTEM BODIES",
       "color": "green",
       "words": [
-        "RED DWARF",
-        "WHITE DWARF",
-        "RED GIANT",
-        "BLUE SUPERGIANT"
+        "MERCURY",
+        "SATURN",
+        "PLUTO",
+        "CERES"
       ]
     },
     {
-      "name": "FAMOUS SPACECRAFT",
+      "name": "SPACE MISSIONS",
       "color": "blue",
       "words": [
-        "VOYAGER",
         "APOLLO",
-        "HUBBLE",
-        "CURIOSITY"
+        "VOYAGER",
+        "CURIOSITY",
+        "HUBBLE"
       ]
     },
     {
@@ -35,9 +35,9 @@ export const connectionsData = {
       "color": "purple",
       "words": [
         "AURORA",
-        "METEOR SHOWER",
         "SUPERNOVA",
-        "SOLAR FLARE"
+        "METEOR SHOWER",
+        "ECLIPSE"
       ]
     }
   ]
