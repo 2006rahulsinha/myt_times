@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "STAR TYPES",
+      "name": "MODES OF TRANSPORT",
       "color": "yellow",
       "words": [
-        "RED DWARF",
-        "BLUE GIANT",
-        "NEUTRON STAR",
-        "WHITE DWARF"
+        "AIRPLANE",
+        "SAILBOAT",
+        "HELICOPTER",
+        "HOT AIR BALLOON"
       ]
     },
     {
-      "name": "SOLAR SYSTEM BODIES",
+      "name": "FAMOUS TRAILS",
       "color": "green",
       "words": [
-        "MERCURY",
-        "SATURN",
-        "PLUTO",
-        "CERES"
+        "APPALACHIAN TRAIL",
+        "CAMINO DE SANTIAGO",
+        "INCA TRAIL",
+        "SILK ROAD"
       ]
     },
     {
-      "name": "SPACE MISSIONS",
+      "name": "ADVENTURE SPORTS",
       "color": "blue",
       "words": [
-        "APOLLO",
-        "VOYAGER",
-        "CURIOSITY",
-        "HUBBLE"
+        "ROCK CLIMBING",
+        "WHITEWATER RAFTING",
+        "BUNGEE JUMPING",
+        "PARAGLIDING"
       ]
     },
     {
-      "name": "ASTRONOMICAL PHENOMENA",
+      "name": "TRAVEL ESSENTIALS",
       "color": "purple",
       "words": [
-        "AURORA",
-        "SUPERNOVA",
-        "METEOR SHOWER",
-        "ECLIPSE"
+        "BACKPACK",
+        "PASSPORT",
+        "MAP",
+        "COMPASS"
       ]
     }
   ]

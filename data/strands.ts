@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Beyond the stars",
+  "themeClue": "Wander the world",
   "grid": [
     [
-      "S",
-      "M",
+      "I",
       "A",
-      "X",
-      "T",
-      "E",
-      "E",
+      "A",
+      "F",
+      "N",
+      "I",
+      "O",
       "L"
     ],
     [
-      "O",
-      "O",
-      "L",
-      "Y",
-      "G",
       "N",
-      "P",
-      "O"
+      "S",
+      "T",
+      "R",
+      "A",
+      "G",
+      "R",
+      "P"
     ],
     [
+      "V",
+      "O",
+      "Y",
+      "N",
+      "I",
       "S",
+      "X",
+      "G"
+    ],
+    [
+      "T",
       "E",
-      "C",
       "A",
+      "U",
+      "M",
+      "E",
+      "J",
+      "N"
+    ],
+    [
+      "R",
+      "E",
+      "G",
+      "O",
+      "Y",
+      "O",
+      "I",
+      "R"
+    ],
+    [
+      "I",
+      "N",
+      "K",
+      "E",
+      "U",
       "A",
-      "L",
-      "H",
+      "U",
       "T"
     ],
     [
-      "S",
-      "A",
-      "E",
-      "A",
-      "C",
+      "G",
       "K",
-      "E",
-      "E"
-    ],
-    [
-      "S",
-      "D",
-      "T",
-      "B",
-      "L",
-      "O",
-      "M",
-      "E"
-    ],
-    [
-      "T",
-      "I",
-      "S",
-      "I",
+      "N",
       "R",
       "D",
-      "L",
-      "I"
-    ],
-    [
+      "V",
       "E",
-      "R",
-      "O",
-      "S",
-      "T",
-      "A",
-      "R",
-      "F"
+      "N"
     ]
   ],
   "answers": [
-    "COSMOSES",
-    "ASTEROIDS",
-    "STARFIELD",
-    "METEORITE",
-    "BLACKHOLE",
-    "PLANET",
-    "GALAXY"
+    "ADVENTURING",
+    "JOURNEY",
+    "EXPLORING",
+    "SAFARI",
+    "MOUNTAINS",
+    "VOYAGE",
+    "TREKKING"
   ],
-  "spangram": "COSMOSES"
+  "spangram": "ADVENTURING"
 };
