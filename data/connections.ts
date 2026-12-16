@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "MODES OF TRANSPORT",
+      "name": "CLASSIC STRATEGY",
       "color": "yellow",
       "words": [
-        "AIRPLANE",
-        "SAILBOAT",
-        "HELICOPTER",
-        "HOT AIR BALLOON"
+        "CHESS",
+        "GO",
+        "RISK",
+        "CATAN"
       ]
     },
     {
-      "name": "FAMOUS TRAILS",
+      "name": "ROLL AND MOVE",
       "color": "green",
       "words": [
-        "APPALACHIAN TRAIL",
-        "CAMINO DE SANTIAGO",
-        "INCA TRAIL",
-        "SILK ROAD"
+        "MONOPOLY",
+        "PARCHEESI",
+        "MOUSETRAP",
+        "THE GAME OF LIFE"
       ]
     },
     {
-      "name": "ADVENTURE SPORTS",
+      "name": "DECK BUILDING",
       "color": "blue",
       "words": [
-        "ROCK CLIMBING",
-        "WHITEWATER RAFTING",
-        "BUNGEE JUMPING",
-        "PARAGLIDING"
+        "DOMINION",
+        "ASCENSION",
+        "STARREALMS",
+        "CLANK"
       ]
     },
     {
-      "name": "TRAVEL ESSENTIALS",
+      "name": "PARTY GAMES",
       "color": "purple",
       "words": [
-        "BACKPACK",
-        "PASSPORT",
-        "MAP",
-        "COMPASS"
+        "CODENAMES",
+        "TELESTRATIONS",
+        "PICTIONARY",
+        "DIXIT"
       ]
     }
   ]

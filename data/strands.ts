@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "Wander the world",
+  "themeClue": "Board game bonanza",
   "grid": [
     [
-      "I",
-      "A",
-      "A",
-      "F",
-      "N",
-      "I",
-      "O",
-      "L"
-    ],
-    [
-      "N",
-      "S",
-      "T",
-      "R",
-      "A",
+      "E",
+      "C",
+      "K",
       "G",
-      "R",
-      "P"
+      "A",
+      "M",
+      "L",
+      "E"
     ],
     [
-      "V",
-      "O",
-      "Y",
-      "N",
+      "H",
+      "E",
+      "A",
+      "D",
+      "E",
       "I",
-      "S",
-      "X",
+      "A",
       "G"
     ],
     [
+      "C",
+      "R",
+      "C",
+      "R",
+      "S",
       "T",
-      "E",
-      "A",
-      "U",
       "M",
-      "E",
-      "J",
-      "N"
+      "E"
     ],
     [
-      "R",
       "E",
-      "G",
-      "O",
-      "Y",
-      "O",
-      "I",
-      "R"
-    ],
-    [
-      "I",
-      "N",
-      "K",
-      "E",
-      "U",
-      "A",
-      "U",
-      "T"
-    ],
-    [
-      "G",
-      "K",
-      "N",
-      "R",
+      "S",
+      "S",
       "D",
-      "V",
+      "O",
+      "A",
+      "S",
+      "D"
+    ],
+    [
+      "M",
+      "A",
+      "G",
+      "G",
+      "R",
+      "B",
+      "C",
+      "I"
+    ],
+    [
+      "I",
+      "C",
       "E",
-      "N"
+      "F",
+      "A",
+      "S",
+      "O",
+      "E"
+    ],
+    [
+      "D",
+      "N",
+      "U",
+      "E",
+      "M",
+      "L",
+      "O",
+      "P"
     ]
   ],
   "answers": [
-    "ADVENTURING",
-    "JOURNEY",
-    "EXPLORING",
-    "SAFARI",
-    "MOUNTAINS",
-    "VOYAGE",
-    "TREKKING"
+    "BOARDGAMEFUN",
+    "DICEGAMES",
+    "CHECKERS",
+    "CARDGAMES",
+    "TILEGAMES",
+    "DICEPOOLS"
   ],
-  "spangram": "ADVENTURING"
+  "spangram": "BOARDGAMEFUN"
 };
