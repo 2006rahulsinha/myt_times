@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Board game bonanza",
+  "themeClue": "Stir, simmer, serve!",
   "grid": [
     [
-      "E",
-      "C",
-      "K",
-      "G",
       "A",
-      "M",
-      "L",
-      "E"
+      "O",
+      "R",
+      "I",
+      "S",
+      "S",
+      "P",
+      "A"
     ],
     [
-      "H",
-      "E",
+      "V",
+      "L",
+      "N",
+      "G",
+      "S",
       "A",
+      "L",
+      "T"
+    ],
+    [
+      "A",
+      "N",
+      "F",
+      "A",
+      "U",
+      "T",
+      "E",
+      "U"
+    ],
+    [
       "D",
       "E",
       "I",
+      "R",
       "A",
-      "G"
-    ],
-    [
-      "C",
-      "R",
-      "C",
-      "R",
-      "S",
-      "T",
       "M",
-      "E"
-    ],
-    [
-      "E",
-      "S",
-      "S",
-      "D",
-      "O",
-      "A",
-      "S",
-      "D"
-    ],
-    [
-      "M",
-      "A",
       "G",
-      "G",
-      "R",
-      "B",
-      "C",
       "I"
     ],
     [
-      "I",
-      "C",
-      "E",
-      "F",
-      "A",
       "S",
-      "O",
-      "E"
-    ],
-    [
-      "D",
-      "N",
+      "S",
+      "T",
+      "T",
+      "A",
       "U",
       "E",
+      "N"
+    ],
+    [
+      "I",
+      "E",
+      "E",
+      "U",
+      "S",
+      "C",
+      "P",
+      "S"
+    ],
+    [
       "M",
+      "M",
+      "R",
       "L",
-      "O",
-      "P"
+      "C",
+      "E",
+      "N",
+      "A"
     ]
   ],
   "answers": [
-    "BOARDGAMEFUN",
-    "DICEGAMES",
-    "CHECKERS",
-    "CARDGAMES",
-    "TILEGAMES",
-    "DICEPOOLS"
+    "FLAVORINGS",
+    "SPATULA",
+    "SAUTEING",
+    "MARINADES",
+    "SIMMER",
+    "LETTUCE",
+    "SAUCEPANS"
   ],
-  "spangram": "BOARDGAMEFUN"
+  "spangram": "FLAVORINGS"
 };

@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "CLASSIC STRATEGY",
+      "name": "SPICES",
       "color": "yellow",
       "words": [
-        "CHESS",
-        "GO",
-        "RISK",
-        "CATAN"
+        "CUMIN",
+        "SAFFRON",
+        "PAPRIKA",
+        "TURMERIC"
       ]
     },
     {
-      "name": "ROLL AND MOVE",
+      "name": "COOKING METHODS",
       "color": "green",
       "words": [
-        "MONOPOLY",
-        "PARCHEESI",
-        "MOUSETRAP",
-        "THE GAME OF LIFE"
+        "ROASTING",
+        "BRAISING",
+        "STEAMING",
+        "SAUTEING"
       ]
     },
     {
-      "name": "DECK BUILDING",
+      "name": "KITCHEN TOOLS",
       "color": "blue",
       "words": [
-        "DOMINION",
-        "ASCENSION",
-        "STARREALMS",
-        "CLANK"
+        "WHISK",
+        "COLANDER",
+        "SPATULA",
+        "MANDOLINE"
       ]
     },
     {
-      "name": "PARTY GAMES",
+      "name": "TYPES OF PASTA",
       "color": "purple",
       "words": [
-        "CODENAMES",
-        "TELESTRATIONS",
-        "PICTIONARY",
-        "DIXIT"
+        "RIGATONI",
+        "FARFALLE",
+        "ORZO",
+        "GNOCCHI"
       ]
     }
   ]
