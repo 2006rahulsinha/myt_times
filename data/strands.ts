@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "Stir, simmer, serve!",
+  "themeClue": "Hidden realms of legend",
   "grid": [
     [
+      "H",
+      "I",
+      "R",
       "A",
+      "L",
+      "M",
+      "S",
+      "D"
+    ],
+    [
+      "T",
+      "C",
+      "E",
+      "K",
+      "N",
+      "O",
+      "G",
+      "R"
+    ],
+    [
+      "Y",
+      "M",
+      "I",
+      "N",
+      "S",
       "O",
       "R",
-      "I",
-      "S",
-      "S",
-      "P",
       "A"
     ],
     [
-      "V",
-      "L",
-      "N",
-      "G",
-      "S",
-      "A",
-      "L",
-      "T"
-    ],
-    [
-      "A",
-      "N",
-      "F",
-      "A",
-      "U",
-      "T",
       "E",
-      "U"
-    ],
-    [
-      "D",
-      "E",
-      "I",
+      "W",
       "R",
-      "A",
-      "M",
-      "G",
-      "I"
+      "F",
+      "E",
+      "E",
+      "R",
+      "C"
     ],
     [
-      "S",
-      "S",
-      "T",
-      "T",
-      "A",
-      "U",
+      "F",
+      "N",
+      "O",
       "E",
-      "N"
+      "L",
+      "R",
+      "S",
+      "E"
     ],
     [
-      "I",
+      "H",
+      "A",
+      "D",
+      "A",
       "E",
-      "E",
-      "U",
-      "S",
+      "A",
       "C",
-      "P",
       "S"
     ],
     [
+      "S",
       "M",
-      "M",
-      "R",
       "L",
-      "C",
-      "E",
+      "T",
       "N",
-      "A"
+      "H",
+      "N",
+      "E"
     ]
   ],
   "answers": [
-    "FLAVORINGS",
-    "SPATULA",
-    "SAUTEING",
-    "MARINADES",
-    "SIMMER",
-    "LETTUCE",
-    "SAUCEPANS"
+    "MYTHICREALMS",
+    "DRAGONKIN",
+    "SORCERESS",
+    "ENCHANTER",
+    "ELFREALM",
+    "SHADOWFEN"
   ],
-  "spangram": "FLAVORINGS"
+  "spangram": "MYTHICREALMS"
 };

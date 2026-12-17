@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "SPICES",
+      "name": "HIGH FANTASY REALMS",
       "color": "yellow",
       "words": [
-        "CUMIN",
-        "SAFFRON",
-        "PAPRIKA",
-        "TURMERIC"
+        "MIDDLE EARTH",
+        "NARNIA",
+        "WESTEROS",
+        "DISCWORLD"
       ]
     },
     {
-      "name": "COOKING METHODS",
+      "name": "MYTHICAL ISLANDS",
       "color": "green",
       "words": [
-        "ROASTING",
-        "BRAISING",
-        "STEAMING",
-        "SAUTEING"
+        "AVALON",
+        "LEMURIA",
+        "ATLANTIS",
+        "SHANGRI LA"
       ]
     },
     {
-      "name": "KITCHEN TOOLS",
+      "name": "MAGICAL SCHOOLS",
       "color": "blue",
       "words": [
-        "WHISK",
-        "COLANDER",
-        "SPATULA",
-        "MANDOLINE"
+        "HOGWARTS",
+        "BEAUXBATONS",
+        "DURMSTRANG",
+        "ILVERMORNY"
       ]
     },
     {
-      "name": "TYPES OF PASTA",
+      "name": "ENCHANTED FORESTS",
       "color": "purple",
       "words": [
-        "RIGATONI",
-        "FARFALLE",
-        "ORZO",
-        "GNOCCHI"
+        "MIRKWOOD",
+        "FANGORN",
+        "FORBIDDEN FOREST",
+        "LOTHLORIEN"
       ]
     }
   ]
