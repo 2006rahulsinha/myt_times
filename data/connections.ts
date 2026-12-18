@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "HIGH FANTASY REALMS",
+      "name": "BREWING METHODS",
       "color": "yellow",
       "words": [
-        "MIDDLE EARTH",
-        "NARNIA",
-        "WESTEROS",
-        "DISCWORLD"
+        "ESPRESSO",
+        "FRENCH PRESS",
+        "AEROPRESS",
+        "COLD BREW"
       ]
     },
     {
-      "name": "MYTHICAL ISLANDS",
+      "name": "COFFEE DRINK TYPES",
       "color": "green",
       "words": [
-        "AVALON",
-        "LEMURIA",
-        "ATLANTIS",
-        "SHANGRI LA"
+        "CAPPUCCINO",
+        "LATTE",
+        "MACCHIATO",
+        "AMERICANO"
       ]
     },
     {
-      "name": "MAGICAL SCHOOLS",
+      "name": "COFFEE SHOP ROLES",
       "color": "blue",
       "words": [
-        "HOGWARTS",
-        "BEAUXBATONS",
-        "DURMSTRANG",
-        "ILVERMORNY"
+        "BARISTA",
+        "ROASTER",
+        "TASTER",
+        "FARMER"
       ]
     },
     {
-      "name": "ENCHANTED FORESTS",
+      "name": "GLOBAL COFFEE TRADITIONS",
       "color": "purple",
       "words": [
-        "MIRKWOOD",
-        "FANGORN",
-        "FORBIDDEN FOREST",
-        "LOTHLORIEN"
+        "TURKISH",
+        "ITALIAN",
+        "ETHIOPIAN",
+        "VIETNAMESE"
       ]
     }
   ]

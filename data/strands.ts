@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Hidden realms of legend",
+  "themeClue": "Brewed rituals",
   "grid": [
     [
-      "H",
+      "T",
       "I",
-      "R",
-      "A",
-      "L",
-      "M",
+      "I",
+      "T",
       "S",
-      "D"
+      "R",
+      "B",
+      "O"
     ],
     [
+      "S",
+      "N",
+      "G",
+      "N",
+      "A",
+      "I",
+      "A",
+      "T"
+    ],
+    [
+      "S",
+      "A",
+      "G",
+      "T",
+      "A",
+      "S",
+      "A",
+      "I"
+    ],
+    [
+      "P",
+      "E",
+      "O",
+      "R",
       "T",
       "C",
-      "E",
-      "K",
-      "N",
-      "O",
-      "G",
-      "R"
-    ],
-    [
-      "Y",
-      "M",
-      "I",
-      "N",
-      "S",
-      "O",
-      "R",
+      "H",
       "A"
     ],
     [
-      "E",
-      "W",
       "R",
-      "F",
-      "E",
-      "E",
-      "R",
-      "C"
-    ],
-    [
-      "F",
-      "N",
-      "O",
-      "E",
       "L",
-      "R",
-      "S",
-      "E"
-    ],
-    [
-      "H",
       "A",
-      "D",
-      "A",
-      "E",
-      "A",
-      "C",
-      "S"
-    ],
-    [
-      "S",
-      "M",
-      "L",
       "T",
-      "N",
-      "H",
-      "N",
+      "C",
+      "A",
+      "R",
+      "B"
+    ],
+    [
+      "E",
+      "O",
+      "T",
+      "R",
+      "C",
+      "M",
+      "E",
       "E"
+    ],
+    [
+      "S",
+      "S",
+      "T",
+      "E",
+      "A",
+      "O",
+      "F",
+      "F"
     ]
   ],
   "answers": [
-    "MYTHICREALMS",
-    "DRAGONKIN",
-    "SORCERESS",
-    "ENCHANTER",
-    "ELFREALM",
-    "SHADOWFEN"
+    "ESPRESSO",
+    "LATTEART",
+    "COFFEEBAR",
+    "MACCHIATO",
+    "BARISTA",
+    "ROASTING",
+    "TASTING"
   ],
-  "spangram": "MYTHICREALMS"
+  "spangram": "ESPRESSO"
 };
