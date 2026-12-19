@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Brewed rituals",
+  "themeClue": "Colors on canvas",
   "grid": [
     [
-      "T",
-      "I",
-      "I",
-      "T",
       "S",
-      "R",
-      "B",
-      "O"
-    ],
-    [
-      "S",
-      "N",
-      "G",
+      "A",
+      "V",
       "N",
       "A",
-      "I",
-      "A",
-      "T"
-    ],
-    [
-      "S",
-      "A",
-      "G",
-      "T",
-      "A",
-      "S",
-      "A",
-      "I"
-    ],
-    [
-      "P",
       "E",
-      "O",
-      "R",
+      "A",
+      "C"
+    ],
+    [
+      "M",
+      "E",
+      "M",
+      "A",
       "T",
       "C",
-      "H",
+      "P",
+      "S"
+    ],
+    [
+      "D",
+      "O",
+      "L",
+      "A",
+      "C",
+      "I",
+      "D",
       "A"
     ],
     [
+      "I",
+      "R",
       "R",
       "L",
-      "A",
-      "T",
-      "C",
-      "A",
-      "R",
-      "B"
+      "G",
+      "N",
+      "I",
+      "P"
     ],
     [
+      "U",
+      "H",
+      "Y",
       "E",
-      "O",
-      "T",
-      "R",
-      "C",
-      "M",
-      "E",
+      "A",
+      "N",
+      "L",
       "E"
     ],
     [
-      "S",
+      "A",
+      "M",
+      "C",
+      "L",
+      "T",
+      "I",
+      "O",
+      "C"
+    ],
+    [
+      "M",
       "S",
       "T",
       "E",
-      "A",
-      "O",
-      "F",
-      "F"
+      "R",
+      "P",
+      "I",
+      "E"
     ]
   ],
   "answers": [
-    "ESPRESSO",
-    "LATTEART",
-    "COFFEEBAR",
-    "MACCHIATO",
-    "BARISTA",
-    "ROASTING",
-    "TASTING"
+    "MASTERPIECE",
+    "OILPAINT",
+    "LANDSCAPE",
+    "CANVAS",
+    "MEDIUM",
+    "CHROMATIC",
+    "GALLERY"
   ],
-  "spangram": "ESPRESSO"
+  "spangram": "MASTERPIECE"
 };

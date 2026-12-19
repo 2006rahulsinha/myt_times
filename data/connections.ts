@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "BREWING METHODS",
+      "name": "PAINT MEDIUMS",
       "color": "yellow",
       "words": [
-        "ESPRESSO",
-        "FRENCH PRESS",
-        "AEROPRESS",
-        "COLD BREW"
+        "OIL",
+        "ACRYLIC",
+        "WATERCOLOR",
+        "TEMPERA"
       ]
     },
     {
-      "name": "COFFEE DRINK TYPES",
+      "name": "ART MOVEMENTS",
       "color": "green",
       "words": [
-        "CAPPUCCINO",
-        "LATTE",
-        "MACCHIATO",
-        "AMERICANO"
+        "IMPRESSIONISM",
+        "CUBISM",
+        "SURREALISM",
+        "BAROQUE"
       ]
     },
     {
-      "name": "COFFEE SHOP ROLES",
+      "name": "BRUSH TYPES",
       "color": "blue",
       "words": [
-        "BARISTA",
-        "ROASTER",
-        "TASTER",
-        "FARMER"
+        "FLAT",
+        "ROUND",
+        "FILBERT",
+        "FAN"
       ]
     },
     {
-      "name": "GLOBAL COFFEE TRADITIONS",
+      "name": "PAINTING SUBJECTS",
       "color": "purple",
       "words": [
-        "TURKISH",
-        "ITALIAN",
-        "ETHIOPIAN",
-        "VIETNAMESE"
+        "PORTRAIT",
+        "LANDSCAPE",
+        "STILL LIFE",
+        "ABSTRACT"
       ]
     }
   ]
