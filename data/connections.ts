@@ -1,23 +1,23 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "PAINT MEDIUMS",
+      "name": "FAMOUS PAINTERS",
       "color": "yellow",
+      "words": [
+        "LEONARDO",
+        "VAN GOGH",
+        "PICASSO",
+        "REMBRANDT"
+      ]
+    },
+    {
+      "name": "PAINTING MEDIUMS",
+      "color": "green",
       "words": [
         "OIL",
         "ACRYLIC",
         "WATERCOLOR",
         "TEMPERA"
-      ]
-    },
-    {
-      "name": "ART MOVEMENTS",
-      "color": "green",
-      "words": [
-        "IMPRESSIONISM",
-        "CUBISM",
-        "SURREALISM",
-        "BAROQUE"
       ]
     },
     {
@@ -31,13 +31,13 @@ export const connectionsData = {
       ]
     },
     {
-      "name": "PAINTING SUBJECTS",
+      "name": "ART MOVEMENTS",
       "color": "purple",
       "words": [
-        "PORTRAIT",
-        "LANDSCAPE",
-        "STILL LIFE",
-        "ABSTRACT"
+        "IMPRESSIONISM",
+        "CUBISM",
+        "SURREALISM",
+        "BAROQUE"
       ]
     }
   ]

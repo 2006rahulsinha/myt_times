@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Colors on canvas",
+  "themeClue": "Palette and canvas",
   "grid": [
     [
+      "E",
+      "O",
+      "C",
       "S",
-      "A",
-      "V",
+      "E",
+      "R",
+      "L",
+      "U"
+    ],
+    [
+      "T",
       "N",
       "A",
-      "E",
-      "A",
+      "D",
+      "L",
+      "U",
+      "P",
       "C"
     ],
     [
-      "M",
+      "O",
       "E",
-      "M",
+      "P",
+      "N",
       "A",
       "T",
-      "C",
-      "P",
+      "S",
+      "I"
+    ],
+    [
+      "I",
+      "T",
+      "R",
+      "T",
+      "D",
+      "G",
+      "N",
+      "W"
+    ],
+    [
+      "L",
+      "I",
+      "R",
+      "A",
+      "I",
+      "R",
+      "A",
       "S"
     ],
     [
-      "D",
+      "P",
+      "T",
+      "N",
       "O",
-      "L",
-      "A",
-      "C",
-      "I",
-      "D",
+      "P",
+      "S",
+      "E",
       "A"
     ],
     [
+      "A",
       "I",
-      "R",
-      "R",
-      "L",
+      "N",
       "G",
-      "N",
-      "I",
-      "P"
-    ],
-    [
-      "U",
-      "H",
-      "Y",
-      "E",
-      "A",
-      "N",
-      "L",
-      "E"
-    ],
-    [
-      "A",
-      "M",
       "C",
-      "L",
-      "T",
-      "I",
-      "O",
-      "C"
-    ],
-    [
-      "M",
-      "S",
-      "T",
-      "E",
-      "R",
-      "P",
-      "I",
-      "E"
+      "A",
+      "N",
+      "V"
     ]
   ],
   "answers": [
-    "MASTERPIECE",
-    "OILPAINT",
+    "OILPAINTING",
+    "CANVASES",
+    "PORTRAIT",
+    "DRAWING",
+    "SCULPTURE",
     "LANDSCAPE",
-    "CANVAS",
-    "MEDIUM",
-    "CHROMATIC",
-    "GALLERY"
+    "TONE"
   ],
-  "spangram": "MASTERPIECE"
+  "spangram": "OILPAINTING"
 };
