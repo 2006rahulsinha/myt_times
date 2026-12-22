@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Palette and canvas",
+  "themeClue": "Nature woven strands",
   "grid": [
     [
-      "E",
-      "O",
-      "C",
+      "N",
+      "T",
+      "I",
+      "N",
       "S",
       "E",
-      "R",
-      "L",
-      "U"
-    ],
-    [
-      "T",
-      "N",
-      "A",
-      "D",
-      "L",
-      "U",
-      "P",
-      "C"
-    ],
-    [
-      "O",
-      "E",
-      "P",
-      "N",
-      "A",
-      "T",
-      "S",
-      "I"
-    ],
-    [
-      "I",
-      "T",
-      "R",
-      "T",
-      "D",
-      "G",
-      "N",
-      "W"
-    ],
-    [
-      "L",
-      "I",
-      "R",
-      "A",
-      "I",
-      "R",
       "A",
       "S"
     ],
     [
-      "P",
-      "T",
-      "N",
-      "O",
-      "P",
-      "S",
+      "U",
+      "A",
+      "D",
+      "A",
+      "G",
       "E",
-      "A"
+      "O",
+      "H"
+    ],
+    [
+      "O",
+      "S",
+      "L",
+      "N",
+      "R",
+      "R",
+      "E",
+      "C"
     ],
     [
       "A",
-      "I",
-      "N",
-      "G",
-      "C",
+      "M",
+      "S",
       "A",
+      "V",
+      "A",
+      "Y",
+      "O"
+    ],
+    [
+      "L",
       "N",
-      "V"
+      "N",
+      "A",
+      "S",
+      "E",
+      "S",
+      "S"
+    ],
+    [
+      "I",
+      "D",
+      "L",
+      "I",
+      "F",
+      "I",
+      "A",
+      "T"
+    ],
+    [
+      "W",
+      "S",
+      "L",
+      "A",
+      "M",
+      "N",
+      "M",
+      "E"
     ]
   ],
   "answers": [
-    "OILPAINTING",
-    "CANVASES",
-    "PORTRAIT",
-    "DRAWING",
-    "SCULPTURE",
-    "LANDSCAPE",
-    "TONE"
+    "ECOSYSTEM",
+    "ANIMALS",
+    "WILDLIFE",
+    "SAVANNA",
+    "MOUNTAIN",
+    "SEASHORE",
+    "GRASSLAND"
   ],
-  "spangram": "OILPAINTING"
+  "spangram": "ECOSYSTEM"
 };

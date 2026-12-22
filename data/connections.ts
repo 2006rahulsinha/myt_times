@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "FAMOUS PAINTERS",
+      "name": "BIG CATS",
       "color": "yellow",
       "words": [
-        "LEONARDO",
-        "VAN GOGH",
-        "PICASSO",
-        "REMBRANDT"
+        "LION",
+        "TIGER",
+        "LEOPARD",
+        "JAGUAR"
       ]
     },
     {
-      "name": "PAINTING MEDIUMS",
+      "name": "BIRDS OF PREY",
       "color": "green",
       "words": [
-        "OIL",
-        "ACRYLIC",
-        "WATERCOLOR",
-        "TEMPERA"
+        "EAGLE",
+        "HAWK",
+        "OWL",
+        "FALCON"
       ]
     },
     {
-      "name": "BRUSH TYPES",
+      "name": "FOREST TREES",
       "color": "blue",
       "words": [
-        "FLAT",
-        "ROUND",
-        "FILBERT",
-        "FAN"
+        "OAK",
+        "PINE",
+        "BIRCH",
+        "REDWOOD"
       ]
     },
     {
-      "name": "ART MOVEMENTS",
+      "name": "MARINE MAMMALS",
       "color": "purple",
       "words": [
-        "IMPRESSIONISM",
-        "CUBISM",
-        "SURREALISM",
-        "BAROQUE"
+        "DOLPHIN",
+        "WHALE",
+        "SEAL",
+        "MANATEE"
       ]
     }
   ]
