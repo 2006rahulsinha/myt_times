@@ -4,127 +4,13 @@ export const crosswordData = {
       "#",
       "#",
       "#",
-      "M",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "O",
-      "#",
-      "#",
-      "C",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "S",
-      "A",
       "F",
-      "A",
-      "R",
       "I",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "S",
-      "#",
-      "#",
-      "C",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "T",
-      "#",
+      "R",
       "E",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
       "P",
-      "U",
-      "M",
-      "A",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "S",
-      "#",
-      "G",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "L",
-      "#",
-      "#",
-      "#"
-    ],
-    [
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "O",
-      "T",
-      "T",
-      "E",
-      "R",
-      "#",
-      "#"
+      "I",
+      "T"
     ],
     [
       "#",
@@ -136,188 +22,332 @@ export const crosswordData = {
       "#",
       "I",
       "#",
-      "#",
-      "#",
       "#"
     ],
     [
       "#",
-      "C",
+      "#",
+      "#",
+      "#",
       "#",
       "B",
+      "#",
+      "C",
+      "#",
+      "#"
+    ],
+    [
+      "C",
       "O",
-      "U",
+      "O",
       "L",
-      "D",
       "E",
       "R",
+      "#",
+      "N",
       "#",
       "#"
     ],
     [
       "#",
-      "O",
+      "#",
+      "#",
+      "#",
+      "#",
+      "E",
+      "#",
+      "I",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      "#",
+      "B",
+      "E",
+      "A",
+      "C",
+      "H",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "Z",
+      "#",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "S",
+      "U",
+      "N",
+      "S",
+      "E",
+      "T",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "I",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "Z",
+      "#",
+      "#",
+      "S",
+      "W",
+      "I",
+      "M",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "Z",
+      "#",
       "#",
       "#",
       "A",
       "#",
       "#",
-      "E",
       "#",
-      "I",
-      "#",
-      "L"
+      "#"
     ],
     [
-      "C",
-      "R",
-      "I",
-      "C",
-      "K",
-      "E",
-      "T",
+      "#",
+      "L",
+      "#",
       "#",
       "#",
       "V",
       "#",
-      "Y"
+      "#",
+      "#",
+      "#"
     ],
     [
-      "#",
-      "A",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "#",
-      "F",
+      "S",
       "E",
-      "R",
-      "N"
-    ],
-    [
-      "G",
+      "A",
+      "S",
+      "H",
+      "E",
       "L",
-      "A",
-      "D",
+      "L",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      "U",
+      "#",
+      "#",
       "E",
       "#",
       "#",
+      "#"
+    ],
+    [
+      "#",
+      "S",
+      "A",
+      "N",
+      "D",
+      "#",
+      "M",
       "#",
       "#",
-      "R",
+      "#"
+    ],
+    [
       "#",
-      "X"
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "O",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "T",
+      "A",
+      "N",
+      "L",
+      "I",
+      "N",
+      "E",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "A",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "#",
+      "D",
+      "#",
+      "#",
+      "#"
+    ],
+    [
+      "#",
+      "I",
+      "C",
+      "E",
+      "D",
+      "T",
+      "E",
+      "A",
+      "#",
+      "#"
     ]
   ],
   "across": [
     {
+      "number": 2,
+      "clue": "Granular gold under your toes",
+      "answer": "SAND",
+      "row": 14,
+      "col": 1
+    },
+    {
       "number": 4,
-      "clue": "Adventure trip where you spot lions and giraffes",
-      "answer": "SAFARI",
-      "row": 2,
-      "col": 3
+      "clue": "Dive in, splash out!",
+      "answer": "SWIM",
+      "row": 9,
+      "col": 4
     },
     {
       "number": 6,
-      "clue": "Mountain cat that purrs in the desert",
-      "answer": "PUMA",
-      "row": 5,
-      "col": 5
+      "clue": "Evening sky painted in orange",
+      "answer": "SUNSET",
+      "row": 7,
+      "col": 1
     },
     {
       "number": 7,
-      "clue": "Leafy plant that unfurls like a tiny fern",
-      "answer": "FERN",
-      "row": 13,
-      "col": 8
+      "clue": "Chilled sip that says “ahhh”",
+      "answer": "ICEDTEA",
+      "row": 19,
+      "col": 1
     },
     {
       "number": 8,
-      "clue": "Sunny clearing in a forest, perfect for picnics",
-      "answer": "GLADE",
-      "row": 14,
+      "clue": "Box that keeps drinks frosty",
+      "answer": "COOLER",
+      "row": 3,
       "col": 0
     },
     {
-      "number": 11,
-      "clue": "Big rock that hikers love to climb",
-      "answer": "BOULDER",
-      "row": 10,
-      "col": 3
+      "number": 9,
+      "clue": "Proof you spent too long in the sun",
+      "answer": "TANLINE",
+      "row": 16,
+      "col": 1
     },
     {
-      "number": 13,
-      "clue": "Nighttime chirper that jumps like a drummer",
-      "answer": "CRICKET",
+      "number": 10,
+      "clue": "Beach treasure you might find in a tide pool",
+      "answer": "SEASHELL",
       "row": 12,
       "col": 0
     },
     {
-      "number": 15,
-      "clue": "Playful river mammal with a sleek coat",
-      "answer": "OTTER",
-      "row": 8,
-      "col": 5
+      "number": 11,
+      "clue": "Sandy stretch for sunbathing",
+      "answer": "BEACH",
+      "row": 5,
+      "col": 4
+    },
+    {
+      "number": 14,
+      "clue": "Campfire's companion for marshmallow magic",
+      "answer": "FIREPIT",
+      "row": 0,
+      "col": 3
     }
   ],
   "down": [
     {
       "number": 1,
-      "clue": "Winding waterway that loves to babble",
-      "answer": "RIVER",
-      "row": 10,
-      "col": 9
-    },
-    {
-      "number": 2,
-      "clue": "Majestic bird that says \"whoosh\" from the sky",
-      "answer": "EAGLE",
-      "row": 4,
-      "col": 8
-    },
-    {
-      "number": 3,
-      "clue": "Sturdy tree that offers acorns to squirrels",
-      "answer": "OAK",
-      "row": 10,
-      "col": 4
-    },
-    {
-      "number": 5,
-      "clue": "Ocean's back‑and‑forth that leaves shells glistening",
-      "answer": "TIDE",
-      "row": 8,
-      "col": 7
-    },
-    {
-      "number": 9,
-      "clue": "Underwater reef builder with a hard coat",
-      "answer": "CORAL",
-      "row": 10,
-      "col": 1
-    },
-    {
-      "number": 10,
-      "clue": "Stealthy feline with tufted ears",
-      "answer": "LYNX",
-      "row": 11,
-      "col": 11
-    },
-    {
-      "number": 12,
-      "clue": "Soft green carpet in damp woods",
-      "answer": "MOSS",
-      "row": 0,
+      "clue": "Bright star that makes the beach sparkle",
+      "answer": "SUN",
+      "row": 12,
       "col": 3
     },
     {
-      "number": 14,
-      "clue": "Spiky desert survivor that stores water",
-      "answer": "CACTUS",
-      "row": 1,
+      "number": 3,
+      "clue": "Rolling roll of ocean rhythm",
+      "answer": "WAVE",
+      "row": 9,
+      "col": 5
+    },
+    {
+      "number": 5,
+      "clue": "Outdoor feast with blanket and bites",
+      "answer": "PICNIC",
+      "row": 0,
+      "col": 7
+    },
+    {
+      "number": 6,
+      "clue": "Heat that makes you wish for shade",
+      "answer": "SIZZLE",
+      "row": 7,
+      "col": 1
+    },
+    {
+      "number": 12,
+      "clue": "Citrus refresher for hot days",
+      "answer": "LEMONADE",
+      "row": 12,
       "col": 6
+    },
+    {
+      "number": 13,
+      "clue": "Gentle wind that ruffles your hair",
+      "answer": "BREEZE",
+      "row": 2,
+      "col": 5
     }
   ]
 };

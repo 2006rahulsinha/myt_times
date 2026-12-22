@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Nature woven strands",
+  "themeClue": "Relaxing seaside fun",
   "grid": [
     [
+      "E",
+      "W",
+      "O",
+      "L",
+      "A",
+      "P",
+      "C",
+      "A"
+    ],
+    [
+      "R",
+      "I",
+      "U",
+      "S",
+      "F",
+      "R",
+      "H",
+      "E"
+    ],
+    [
+      "C",
+      "N",
+      "U",
+      "N",
+      "H",
       "N",
       "T",
-      "I",
-      "N",
-      "S",
-      "E",
-      "A",
-      "S"
+      "B"
     ],
     [
-      "U",
-      "A",
-      "D",
-      "A",
-      "G",
       "E",
-      "O",
-      "H"
-    ],
-    [
-      "O",
-      "S",
-      "L",
-      "N",
+      "B",
+      "B",
       "R",
-      "R",
-      "E",
-      "C"
-    ],
-    [
-      "A",
-      "M",
-      "S",
-      "A",
-      "V",
-      "A",
-      "Y",
-      "O"
-    ],
-    [
-      "L",
-      "N",
-      "N",
-      "A",
-      "S",
-      "E",
-      "S",
-      "S"
-    ],
-    [
-      "I",
-      "D",
-      "L",
-      "I",
+      "C",
       "F",
-      "I",
-      "A",
-      "T"
+      "U",
+      "Y"
     ],
     [
-      "W",
+      "C",
       "S",
-      "L",
+      "E",
       "A",
+      "L",
+      "P",
+      "F",
+      "S"
+    ],
+    [
+      "R",
       "M",
-      "N",
-      "M",
+      "P",
+      "O",
+      "I",
+      "L",
+      "L",
+      "L"
+    ],
+    [
+      "E",
+      "A",
+      "S",
+      "E",
+      "A",
+      "S",
+      "H",
       "E"
     ]
   ],
   "answers": [
-    "ECOSYSTEM",
-    "ANIMALS",
-    "WILDLIFE",
-    "SAVANNA",
-    "MOUNTAIN",
-    "SEASHORE",
-    "GRASSLAND"
+    "BEACHPARTY",
+    "SUNFLOWER",
+    "ICECREAM",
+    "SEASHELL",
+    "FLIPFLOPS",
+    "BEACH",
+    "SUNBURN"
   ],
-  "spangram": "ECOSYSTEM"
+  "spangram": "BEACHPARTY"
 };

@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "BIG CATS",
+      "name": "BEACH ACTIVITIES",
       "color": "yellow",
       "words": [
-        "LION",
-        "TIGER",
-        "LEOPARD",
-        "JAGUAR"
+        "SURFING",
+        "SUNBATHING",
+        "BEACH VOLLEYBALL",
+        "SANDCASTLE"
       ]
     },
     {
-      "name": "BIRDS OF PREY",
+      "name": "SUMMER DRINKS",
       "color": "green",
       "words": [
-        "EAGLE",
-        "HAWK",
-        "OWL",
-        "FALCON"
+        "LEMONADE",
+        "ICED TEA",
+        "COCONUT WATER",
+        "FRUIT SMOOTHIE"
       ]
     },
     {
-      "name": "FOREST TREES",
+      "name": "SUMMER MUSIC GENRES",
       "color": "blue",
       "words": [
-        "OAK",
-        "PINE",
-        "BIRCH",
-        "REDWOOD"
+        "REGGAE",
+        "POP",
+        "SURF ROCK",
+        "CALYPSO"
       ]
     },
     {
-      "name": "MARINE MAMMALS",
+      "name": "SEASONAL FOODS",
       "color": "purple",
       "words": [
-        "DOLPHIN",
-        "WHALE",
-        "SEAL",
-        "MANATEE"
+        "GRILLED CORN",
+        "WATERMELON",
+        "BBQ RIBS",
+        "ICE CREAM"
       ]
     }
   ]
