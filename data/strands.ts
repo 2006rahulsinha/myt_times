@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Relaxing seaside fun",
+  "themeClue": "Ocean life",
   "grid": [
     [
       "E",
       "W",
-      "O",
-      "L",
       "A",
-      "P",
+      "S",
+      "O",
       "C",
+      "T",
+      "O"
+    ],
+    [
+      "U",
+      "T",
+      "R",
+      "E",
+      "J",
+      "S",
+      "S",
+      "P"
+    ],
+    [
+      "L",
+      "E",
+      "Y",
+      "L",
+      "L",
+      "S",
+      "H",
+      "U"
+    ],
+    [
+      "B",
+      "F",
+      "A",
+      "L",
+      "E",
+      "E",
+      "K",
       "A"
     ],
     [
-      "R",
       "I",
-      "U",
-      "S",
-      "F",
       "R",
-      "H",
-      "E"
-    ],
-    [
-      "C",
-      "N",
-      "U",
-      "N",
-      "H",
-      "N",
-      "T",
-      "B"
-    ],
-    [
-      "E",
-      "B",
-      "B",
-      "R",
-      "C",
-      "F",
-      "U",
-      "Y"
-    ],
-    [
-      "C",
       "S",
-      "E",
-      "A",
+      "R",
+      "Z",
       "L",
-      "P",
-      "F",
-      "S"
-    ],
-    [
-      "R",
-      "M",
-      "P",
       "O",
-      "I",
-      "L",
-      "L",
-      "L"
+      "R"
     ],
     [
-      "E",
-      "A",
       "S",
-      "E",
-      "A",
+      "O",
       "S",
+      "B",
+      "E",
+      "S",
+      "O",
+      "P"
+    ],
+    [
       "H",
+      "C",
+      "E",
+      "A",
+      "T",
+      "I",
+      "D",
       "E"
     ]
   ],
   "answers": [
-    "BEACHPARTY",
-    "SUNFLOWER",
-    "ICECREAM",
-    "SEASHELL",
-    "FLIPFLOPS",
-    "BEACH",
-    "SUNBURN"
+    "BLUEWATERS",
+    "OCTOPUS",
+    "SHARKS",
+    "JELLYFISH",
+    "CORALS",
+    "SEABREEZE",
+    "TIDEPOOLS"
   ],
-  "spangram": "BEACHPARTY"
+  "spangram": "BLUEWATERS"
 };

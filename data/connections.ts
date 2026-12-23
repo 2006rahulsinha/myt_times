@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "BEACH ACTIVITIES",
+      "name": "MARINE MAMMALS",
       "color": "yellow",
       "words": [
-        "SURFING",
-        "SUNBATHING",
-        "BEACH VOLLEYBALL",
-        "SANDCASTLE"
+        "BLUE WHALE",
+        "DOLPHIN",
+        "SEAL",
+        "MANATEE"
       ]
     },
     {
-      "name": "SUMMER DRINKS",
+      "name": "BONY FISH",
       "color": "green",
       "words": [
-        "LEMONADE",
-        "ICED TEA",
-        "COCONUT WATER",
-        "FRUIT SMOOTHIE"
+        "CLOWNFISH",
+        "PARROTFISH",
+        "SWORDFISH",
+        "ANGELFISH"
       ]
     },
     {
-      "name": "SUMMER MUSIC GENRES",
+      "name": "CRUSTACEANS",
       "color": "blue",
       "words": [
-        "REGGAE",
-        "POP",
-        "SURF ROCK",
-        "CALYPSO"
+        "LOBSTER",
+        "CRAB",
+        "SHRIMP",
+        "KRILL"
       ]
     },
     {
-      "name": "SEASONAL FOODS",
+      "name": "SEA TURTLES",
       "color": "purple",
       "words": [
-        "GRILLED CORN",
-        "WATERMELON",
-        "BBQ RIBS",
-        "ICE CREAM"
+        "LOGGERHEAD",
+        "GREEN TURTLE",
+        "LEATHERBACK",
+        "HAWKSBILL"
       ]
     }
   ]
