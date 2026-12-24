@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Ocean life",
+  "themeClue": "White blanket falling",
   "grid": [
     [
-      "E",
       "W",
-      "A",
-      "S",
-      "O",
-      "C",
-      "T",
-      "O"
-    ],
-    [
-      "U",
-      "T",
-      "R",
-      "E",
-      "J",
-      "S",
-      "S",
-      "P"
-    ],
-    [
-      "L",
-      "E",
-      "Y",
-      "L",
-      "L",
-      "S",
-      "H",
-      "U"
-    ],
-    [
       "B",
-      "F",
-      "A",
+      "S",
       "L",
+      "N",
+      "O",
       "E",
+      "K"
+    ],
+    [
+      "O",
+      "O",
+      "D",
       "E",
-      "K",
+      "S",
+      "W",
+      "L",
       "A"
     ],
     [
+      "R",
+      "N",
+      "U",
+      "N",
+      "D",
+      "S",
+      "F",
+      "T"
+    ],
+    [
+      "D",
       "I",
-      "R",
       "S",
-      "R",
-      "Z",
-      "L",
-      "O",
-      "R"
-    ],
-    [
-      "S",
-      "O",
-      "S",
-      "B",
       "E",
-      "S",
-      "O",
-      "P"
-    ],
-    [
-      "H",
-      "C",
-      "E",
-      "A",
       "T",
       "I",
-      "D",
-      "E"
+      "B",
+      "S"
+    ],
+    [
+      "S",
+      "W",
+      "F",
+      "T",
+      "F",
+      "R",
+      "O",
+      "L"
+    ],
+    [
+      "N",
+      "F",
+      "O",
+      "N",
+      "S",
+      "S",
+      "E",
+      "C"
+    ],
+    [
+      "O",
+      "W",
+      "A",
+      "L",
+      "L",
+      "I",
+      "C",
+      "I"
     ]
   ],
   "answers": [
-    "BLUEWATERS",
-    "OCTOPUS",
-    "SHARKS",
-    "JELLYFISH",
-    "CORALS",
-    "SEABREEZE",
-    "TIDEPOOLS"
+    "SNOWFALL",
+    "ICICLES",
+    "SNOWDRIFT",
+    "FROSTBITE",
+    "SNOWBOUND",
+    "SLEDS",
+    "SNOWFLAKE"
   ],
-  "spangram": "BLUEWATERS"
+  "spangram": "SNOWFALL"
 };

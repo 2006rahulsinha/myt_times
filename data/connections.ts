@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "MARINE MAMMALS",
+      "name": "WINTER SPORTS",
       "color": "yellow",
       "words": [
-        "BLUE WHALE",
-        "DOLPHIN",
-        "SEAL",
-        "MANATEE"
+        "SKIING",
+        "SNOWBOARDING",
+        "ICE SKATING",
+        "SLEDDING"
       ]
     },
     {
-      "name": "BONY FISH",
+      "name": "SNOWFLAKE TYPES",
       "color": "green",
       "words": [
-        "CLOWNFISH",
-        "PARROTFISH",
-        "SWORDFISH",
-        "ANGELFISH"
+        "DENDRITE",
+        "PLATE",
+        "COLUMN",
+        "NEEDLE"
       ]
     },
     {
-      "name": "CRUSTACEANS",
+      "name": "FESTIVE FOODS",
       "color": "blue",
       "words": [
-        "LOBSTER",
-        "CRAB",
-        "SHRIMP",
-        "KRILL"
+        "EGGNOG",
+        "GINGERBREAD",
+        "HOT COCOA",
+        "PEPPERMINT"
       ]
     },
     {
-      "name": "SEA TURTLES",
+      "name": "COLD WEATHER GEAR",
       "color": "purple",
       "words": [
-        "LOGGERHEAD",
-        "GREEN TURTLE",
-        "LEATHERBACK",
-        "HAWKSBILL"
+        "MITTENS",
+        "SCARF",
+        "PARKA",
+        "BOOTS"
       ]
     }
   ]
