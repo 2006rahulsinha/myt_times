@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "WINTER SPORTS",
+      "name": "KISS TYPES",
       "color": "yellow",
       "words": [
-        "SKIING",
-        "SNOWBOARDING",
-        "ICE SKATING",
-        "SLEDDING"
+        "PECK",
+        "SMOOCH",
+        "BUTTERFLY",
+        "FRENCH"
       ]
     },
     {
-      "name": "SNOWFLAKE TYPES",
+      "name": "ROMANTIC SYMBOLS",
       "color": "green",
       "words": [
-        "DENDRITE",
-        "PLATE",
-        "COLUMN",
-        "NEEDLE"
+        "HEART",
+        "ROSE",
+        "CUPID",
+        "DOVE"
       ]
     },
     {
-      "name": "FESTIVE FOODS",
+      "name": "LOVE LANGUAGES",
       "color": "blue",
       "words": [
-        "EGGNOG",
-        "GINGERBREAD",
-        "HOT COCOA",
-        "PEPPERMINT"
+        "WORDS",
+        "ACTS",
+        "GIFTS",
+        "TOUCH"
       ]
     },
     {
-      "name": "COLD WEATHER GEAR",
+      "name": "CLASSIC ROMANCE FILMS",
       "color": "purple",
       "words": [
-        "MITTENS",
-        "SCARF",
-        "PARKA",
-        "BOOTS"
+        "CASABLANCA",
+        "TITANIC",
+        "PRIDEANDPREJUDICE",
+        "NOTEBOOK"
       ]
     }
   ]

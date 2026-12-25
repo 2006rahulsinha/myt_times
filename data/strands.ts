@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "White blanket falling",
+  "themeClue": "Love's intertwined threads",
   "grid": [
     [
-      "W",
-      "B",
-      "S",
-      "L",
-      "N",
-      "O",
-      "E",
-      "K"
-    ],
-    [
-      "O",
-      "O",
-      "D",
-      "E",
-      "S",
-      "W",
-      "L",
-      "A"
-    ],
-    [
       "R",
-      "N",
       "U",
+      "R",
+      "O",
+      "M",
+      "A",
       "N",
-      "D",
-      "S",
-      "F",
       "T"
     ],
     [
-      "D",
-      "I",
-      "S",
-      "E",
       "T",
+      "S",
+      "O",
+      "C",
+      "M",
+      "S",
       "I",
-      "B",
-      "S"
+      "I"
     ],
     [
-      "S",
-      "W",
+      "H",
+      "P",
+      "A",
       "F",
-      "T",
       "F",
-      "R",
-      "O",
-      "L"
-    ],
-    [
-      "N",
-      "F",
-      "O",
-      "N",
-      "S",
-      "S",
       "E",
+      "C",
       "C"
     ],
     [
-      "O",
-      "W",
-      "A",
-      "L",
-      "L",
       "I",
-      "C",
+      "A",
+      "F",
+      "N",
+      "I",
+      "N",
+      "O",
+      "T"
+    ],
+    [
+      "T",
+      "E",
+      "A",
+      "T",
+      "A",
+      "A",
+      "R",
       "I"
+    ],
+    [
+      "U",
+      "H",
+      "R",
+      "C",
+      "P",
+      "S",
+      "R",
+      "A"
+    ],
+    [
+      "A",
+      "T",
+      "E",
+      "H",
+      "E",
+      "U",
+      "O",
+      "M"
     ]
   ],
   "answers": [
-    "SNOWFALL",
-    "ICICLES",
-    "SNOWDRIFT",
-    "FROSTBITE",
-    "SNOWBOUND",
-    "SLEDS",
-    "SNOWFLAKE"
+    "ROMANTICISM",
+    "COURTSHIP",
+    "AFFECTION",
+    "INFATUATE",
+    "HEARTACHE",
+    "PARAMOURS"
   ],
-  "spangram": "SNOWFALL"
+  "spangram": "ROMANTICISM"
 };
