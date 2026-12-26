@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Love's intertwined threads",
+  "themeClue": "Colors of the crisp season",
   "grid": [
     [
-      "R",
-      "U",
-      "R",
-      "O",
-      "M",
       "A",
+      "E",
+      "U",
+      "T",
+      "U",
+      "M",
       "N",
-      "T"
+      "W"
     ],
     [
       "T",
-      "S",
-      "O",
-      "C",
-      "M",
-      "S",
-      "I",
+      "W",
+      "A",
+      "E",
+      "V",
+      "A",
+      "N",
       "I"
     ],
     [
-      "H",
-      "P",
-      "A",
-      "F",
-      "F",
       "E",
-      "C",
-      "C"
-    ],
-    [
-      "I",
-      "A",
-      "F",
-      "N",
-      "I",
-      "N",
-      "O",
-      "T"
-    ],
-    [
-      "T",
-      "E",
-      "A",
-      "T",
-      "A",
-      "A",
       "R",
-      "I"
-    ],
-    [
-      "U",
-      "H",
-      "R",
-      "C",
-      "P",
+      "S",
+      "S",
       "S",
       "R",
+      "H",
+      "D"
+    ],
+    [
+      "A",
+      "O",
+      "R",
+      "S",
+      "E",
+      "T",
+      "L",
+      "S"
+    ],
+    [
+      "C",
+      "L",
+      "E",
+      "N",
+      "N",
+      "C",
+      "A",
       "A"
     ],
     [
+      "E",
+      "F",
       "A",
-      "T",
-      "E",
-      "H",
-      "E",
+      "M",
+      "P",
+      "R",
+      "N",
+      "U"
+    ],
+    [
+      "L",
+      "P",
+      "A",
+      "S",
+      "I",
+      "M",
       "U",
-      "O",
-      "M"
+      "T"
     ]
   ],
   "answers": [
-    "ROMANTICISM",
-    "COURTSHIP",
-    "AFFECTION",
-    "INFATUATE",
-    "HEARTACHE",
-    "PARAMOURS"
+    "AUTUMNWINDS",
+    "AUTUMNAL",
+    "HARVEST",
+    "CRISPNESS",
+    "SWEATER",
+    "ACORN",
+    "MAPLELEAF"
   ],
-  "spangram": "ROMANTICISM"
+  "spangram": "AUTUMNWINDS"
 };

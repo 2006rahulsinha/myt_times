@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "KISS TYPES",
+      "name": "CHANGING LEAVES",
       "color": "yellow",
       "words": [
-        "PECK",
-        "SMOOCH",
-        "BUTTERFLY",
-        "FRENCH"
+        "MAPLE",
+        "OAK",
+        "BIRCH",
+        "CHESTNUT"
       ]
     },
     {
-      "name": "ROMANTIC SYMBOLS",
+      "name": "HARVEST FOODS",
       "color": "green",
       "words": [
-        "HEART",
-        "ROSE",
-        "CUPID",
-        "DOVE"
+        "PUMPKIN",
+        "APPLE",
+        "CORN",
+        "SQUASH"
       ]
     },
     {
-      "name": "LOVE LANGUAGES",
+      "name": "SEASONAL WEATHER",
       "color": "blue",
       "words": [
-        "WORDS",
-        "ACTS",
-        "GIFTS",
-        "TOUCH"
+        "DRIZZLE",
+        "FROST",
+        "GUST",
+        "MIST"
       ]
     },
     {
-      "name": "CLASSIC ROMANCE FILMS",
+      "name": "FALL CELEBRATIONS",
       "color": "purple",
       "words": [
-        "CASABLANCA",
-        "TITANIC",
-        "PRIDEANDPREJUDICE",
-        "NOTEBOOK"
+        "THANKSGIVING",
+        "HALLOWEEN",
+        "HARVEST FAIR",
+        "LEAF PEEPING"
       ]
     }
   ]
