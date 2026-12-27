@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Colors of the crisp season",
+  "themeClue": "Big top thrills",
   "grid": [
     [
-      "A",
-      "E",
-      "U",
+      "G",
       "T",
-      "U",
-      "M",
-      "N",
-      "W"
-    ],
-    [
-      "T",
-      "W",
-      "A",
-      "E",
-      "V",
-      "A",
-      "N",
-      "I"
-    ],
-    [
-      "E",
-      "R",
+      "P",
       "S",
-      "S",
-      "S",
-      "R",
-      "H",
-      "D"
-    ],
-    [
-      "A",
+      "F",
       "O",
       "R",
-      "S",
-      "E",
-      "T",
-      "L",
-      "S"
+      "M"
     ],
     [
-      "C",
-      "L",
-      "E",
-      "N",
-      "N",
-      "C",
-      "A",
-      "A"
-    ],
-    [
-      "E",
-      "F",
-      "A",
-      "M",
-      "P",
-      "R",
-      "N",
-      "U"
-    ],
-    [
-      "L",
-      "P",
-      "A",
-      "S",
       "I",
-      "M",
-      "U",
+      "O",
+      "H",
+      "R",
+      "C",
+      "E",
+      "R",
+      "E"
+    ],
+    [
+      "B",
+      "O",
+      "E",
+      "L",
+      "O",
+      "W",
+      "Z",
       "T"
+    ],
+    [
+      "W",
+      "U",
+      "P",
+      "O",
+      "H",
+      "S",
+      "E",
+      "R"
+    ],
+    [
+      "A",
+      "C",
+      "S",
+      "W",
+      "N",
+      "P",
+      "A",
+      "G"
+    ],
+    [
+      "C",
+      "B",
+      "R",
+      "I",
+      "C",
+      "E",
+      "L",
+      "G"
+    ],
+    [
+      "R",
+      "O",
+      "A",
+      "T",
+      "I",
+      "C",
+      "J",
+      "U"
     ]
   ],
   "answers": [
-    "AUTUMNWINDS",
-    "AUTUMNAL",
-    "HARVEST",
-    "CRISPNESS",
-    "SWEATER",
-    "ACORN",
-    "MAPLELEAF"
+    "BIGTOPSHOW",
+    "ACROBATIC",
+    "JUGGLE",
+    "CIRCUS",
+    "PERFORMER",
+    "TRAPEZE",
+    "CLOWNSHOW"
   ],
-  "spangram": "AUTUMNWINDS"
+  "spangram": "BIGTOPSHOW"
 };

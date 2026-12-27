@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "CHANGING LEAVES",
+      "name": "PERFORMERS",
       "color": "yellow",
       "words": [
-        "MAPLE",
-        "OAK",
-        "BIRCH",
-        "CHESTNUT"
+        "ACROBAT",
+        "CLOWN",
+        "LIONTAMER",
+        "CONTORTIONIST"
       ]
     },
     {
-      "name": "HARVEST FOODS",
+      "name": "RIDES ATTRACTIONS",
       "color": "green",
       "words": [
-        "PUMPKIN",
-        "APPLE",
-        "CORN",
-        "SQUASH"
+        "FERRIS WHEEL",
+        "CAROUSEL",
+        "ROLLER COASTER",
+        "BUMPER CARS"
       ]
     },
     {
-      "name": "SEASONAL WEATHER",
+      "name": "CONCESSIONS",
       "color": "blue",
       "words": [
-        "DRIZZLE",
-        "FROST",
-        "GUST",
-        "MIST"
+        "COTTON CANDY",
+        "POPCORN",
+        "HOTDOG",
+        "FRIED DOUGH"
       ]
     },
     {
-      "name": "FALL CELEBRATIONS",
+      "name": "GAMES",
       "color": "purple",
       "words": [
-        "THANKSGIVING",
-        "HALLOWEEN",
-        "HARVEST FAIR",
-        "LEAF PEEPING"
+        "RING TOSS",
+        "BALLOON DARTS",
+        "STRENGTH TEST",
+        "FISHING POND"
       ]
     }
   ]

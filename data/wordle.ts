@@ -1,5 +1,5 @@
 export const wordleData = {
-  "answer": "CIDER",
+  "answer": "CLOWN",
   "validGuesses": [
     "ACTOR",
     "ADORE",
