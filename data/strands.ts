@@ -1,84 +1,85 @@
 export const strandsData = {
-  "themeClue": "Beyond the stars",
+  "themeClue": "Greek tales and beyond",
   "grid": [
     [
       "O",
-      "N",
-      "A",
+      "G",
       "T",
-      "M",
-      "O",
-      "O",
+      "H",
+      "I",
+      "C",
+      "W",
+      "O"
+    ],
+    [
+      "D",
+      "D",
+      "L",
+      "Y",
+      "H",
+      "T",
+      "L",
       "R"
     ],
     [
-      "V",
-      "A",
-      "R",
-      "R",
-      "S",
-      "I",
-      "N",
-      "T"
-    ],
-    [
-      "B",
-      "A",
-      "C",
-      "E",
-      "F",
-      "S",
-      "C",
-      "S"
-    ],
-    [
-      "L",
-      "L",
-      "O",
-      "K",
-      "P",
-      "I",
-      "E",
-      "A"
-    ],
-    [
       "E",
       "S",
-      "E",
-      "H",
-      "U",
-      "I",
       "M",
-      "L"
-    ],
-    [
       "A",
-      "L",
-      "T",
-      "I",
-      "S",
       "C",
-      "S",
+      "I",
+      "Y",
       "D"
     ],
     [
+      "S",
+      "H",
+      "M",
+      "O",
+      "E",
+      "R",
+      "E",
+      "M"
+    ],
+    [
+      "E",
+      "E",
+      "N",
+      "C",
+      "E",
+      "Y",
+      "T",
+      "M"
+    ],
+    [
+      "R",
+      "N",
+      "S",
+      "R",
+      "P",
+      "S",
+      "R",
+      "O"
+    ],
+    [
+      "O",
+      "I",
       "T",
       "E",
-      "L",
-      "Y",
       "A",
-      "R",
-      "O",
-      "C"
+      "T",
+      "Y",
+      "N"
     ]
   ],
   "answers": [
-    "ASTRONOMICS",
-    "STARFIELD",
-    "COSMICRAY",
-    "SUPERNOVA",
-    "BLACKHOLE",
-    "SATELLITE"
+    "MYTHICWORLD",
+    "MYTHICAL",
+    "GODDESS",
+    "HEROINE",
+    "MONSTER",
+    "CEREMONY",
+    "TAPESTRY"
   ],
-  "spangram": "ASTRONOMICS"
+  "spangram": "MYTHICWORLD"
 };

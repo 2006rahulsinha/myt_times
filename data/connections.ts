@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "PLANETS",
+      "name": "OLYMPIAN GODS",
       "color": "yellow",
       "words": [
-        "MERCURY",
-        "VENUS",
-        "EARTH",
-        "MARS"
+        "ZEUS",
+        "HERA",
+        "POSEIDON",
+        "ATHENA"
       ]
     },
     {
-      "name": "SPACECRAFT",
+      "name": "NORSE CREATURES",
       "color": "green",
       "words": [
-        "APOLLO",
-        "VOYAGER",
-        "SOYUZ",
-        "FALCON"
+        "FENRIR",
+        "JORMUNGANDR",
+        "VALKYRIE",
+        "NIDHOGG"
       ]
     },
     {
-      "name": "ASTRONOMICAL PHENOMENA",
+      "name": "EGYPTIAN DEITIES",
       "color": "blue",
       "words": [
-        "SUPERNOVA",
-        "BLACK HOLE",
-        "NEBULA",
-        "AURORA"
+        "RA",
+        "ISIS",
+        "HORUS",
+        "ANUBIS"
       ]
     },
     {
-      "name": "CONSTELLATIONS",
+      "name": "LEGENDARY ARMS",
       "color": "purple",
       "words": [
-        "ANDROMEDA",
-        "CYGNUS",
-        "PEGASUS",
-        "URSA MAJOR"
+        "EXCALIBUR",
+        "MJOLNIR",
+        "GUNGNIR",
+        "AEGIS"
       ]
     }
   ]
