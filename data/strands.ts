@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "Big top thrills",
+  "themeClue": "Beyond the stars",
   "grid": [
     [
-      "G",
+      "O",
+      "N",
+      "A",
       "T",
-      "P",
-      "S",
-      "F",
+      "M",
       "O",
-      "R",
-      "M"
-    ],
-    [
-      "I",
       "O",
-      "H",
-      "R",
-      "C",
-      "E",
-      "R",
-      "E"
-    ],
-    [
-      "B",
-      "O",
-      "E",
-      "L",
-      "O",
-      "W",
-      "Z",
-      "T"
-    ],
-    [
-      "W",
-      "U",
-      "P",
-      "O",
-      "H",
-      "S",
-      "E",
       "R"
     ],
     [
+      "V",
       "A",
-      "C",
+      "R",
+      "R",
       "S",
-      "W",
+      "I",
       "N",
-      "P",
-      "A",
-      "G"
+      "T"
     ],
     [
-      "C",
       "B",
-      "R",
-      "I",
+      "A",
       "C",
       "E",
-      "L",
-      "G"
+      "F",
+      "S",
+      "C",
+      "S"
     ],
     [
-      "R",
+      "L",
+      "L",
       "O",
+      "K",
+      "P",
+      "I",
+      "E",
+      "A"
+    ],
+    [
+      "E",
+      "S",
+      "E",
+      "H",
+      "U",
+      "I",
+      "M",
+      "L"
+    ],
+    [
       "A",
+      "L",
       "T",
       "I",
+      "S",
       "C",
-      "J",
-      "U"
+      "S",
+      "D"
+    ],
+    [
+      "T",
+      "E",
+      "L",
+      "Y",
+      "A",
+      "R",
+      "O",
+      "C"
     ]
   ],
   "answers": [
-    "BIGTOPSHOW",
-    "ACROBATIC",
-    "JUGGLE",
-    "CIRCUS",
-    "PERFORMER",
-    "TRAPEZE",
-    "CLOWNSHOW"
+    "ASTRONOMICS",
+    "STARFIELD",
+    "COSMICRAY",
+    "SUPERNOVA",
+    "BLACKHOLE",
+    "SATELLITE"
   ],
-  "spangram": "BIGTOPSHOW"
+  "spangram": "ASTRONOMICS"
 };

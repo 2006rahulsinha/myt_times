@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "PERFORMERS",
+      "name": "PLANETS",
       "color": "yellow",
       "words": [
-        "ACROBAT",
-        "CLOWN",
-        "LIONTAMER",
-        "CONTORTIONIST"
+        "MERCURY",
+        "VENUS",
+        "EARTH",
+        "MARS"
       ]
     },
     {
-      "name": "RIDES ATTRACTIONS",
+      "name": "SPACECRAFT",
       "color": "green",
       "words": [
-        "FERRIS WHEEL",
-        "CAROUSEL",
-        "ROLLER COASTER",
-        "BUMPER CARS"
+        "APOLLO",
+        "VOYAGER",
+        "SOYUZ",
+        "FALCON"
       ]
     },
     {
-      "name": "CONCESSIONS",
+      "name": "ASTRONOMICAL PHENOMENA",
       "color": "blue",
       "words": [
-        "COTTON CANDY",
-        "POPCORN",
-        "HOTDOG",
-        "FRIED DOUGH"
+        "SUPERNOVA",
+        "BLACK HOLE",
+        "NEBULA",
+        "AURORA"
       ]
     },
     {
-      "name": "GAMES",
+      "name": "CONSTELLATIONS",
       "color": "purple",
       "words": [
-        "RING TOSS",
-        "BALLOON DARTS",
-        "STRENGTH TEST",
-        "FISHING POND"
+        "ANDROMEDA",
+        "CYGNUS",
+        "PEGASUS",
+        "URSA MAJOR"
       ]
     }
   ]
