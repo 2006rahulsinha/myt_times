@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "OLYMPIAN GODS",
+      "name": "BREWING METHODS",
       "color": "yellow",
       "words": [
-        "ZEUS",
-        "HERA",
-        "POSEIDON",
-        "ATHENA"
+        "ESPRESSO",
+        "FRENCH PRESS",
+        "POUR OVER",
+        "AEROPRESS"
       ]
     },
     {
-      "name": "NORSE CREATURES",
+      "name": "COFFEEHOUSE ROLES",
       "color": "green",
       "words": [
-        "FENRIR",
-        "JORMUNGANDR",
-        "VALKYRIE",
-        "NIDHOGG"
+        "BARISTA",
+        "ROASTER",
+        "TASTER",
+        "GRINDER"
       ]
     },
     {
-      "name": "EGYPTIAN DEITIES",
+      "name": "FLAVOR NOTES",
       "color": "blue",
       "words": [
-        "RA",
-        "ISIS",
-        "HORUS",
-        "ANUBIS"
+        "CHOCOLATE",
+        "CITRUS",
+        "CARAMEL",
+        "BERRY"
       ]
     },
     {
-      "name": "LEGENDARY ARMS",
+      "name": "WORLD COFFEE STYLES",
       "color": "purple",
       "words": [
-        "EXCALIBUR",
-        "MJOLNIR",
-        "GUNGNIR",
-        "AEGIS"
+        "TURKISH COFFEE",
+        "ITALIAN CAPPUCCINO",
+        "ETHIOPIAN BUNA",
+        "JAPANESE ICED"
       ]
     }
   ]

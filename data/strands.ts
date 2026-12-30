@@ -1,85 +1,85 @@
 export const strandsData = {
-  "themeClue": "Greek tales and beyond",
+  "themeClue": "Sip, savor, repeat",
   "grid": [
     [
-      "O",
-      "G",
-      "T",
-      "H",
-      "I",
-      "C",
-      "W",
-      "O"
-    ],
-    [
-      "D",
-      "D",
-      "L",
-      "Y",
-      "H",
-      "T",
-      "L",
-      "R"
-    ],
-    [
+      "F",
+      "F",
       "E",
-      "S",
-      "M",
-      "A",
-      "C",
-      "I",
-      "Y",
-      "D"
-    ],
-    [
-      "S",
-      "H",
-      "M",
-      "O",
-      "E",
-      "R",
-      "E",
-      "M"
-    ],
-    [
-      "E",
-      "E",
-      "N",
-      "C",
-      "E",
-      "Y",
-      "T",
-      "M"
-    ],
-    [
-      "R",
-      "N",
-      "S",
       "R",
       "P",
-      "S",
+      "U",
+      "E",
+      "E"
+    ],
+    [
+      "O",
+      "E",
+      "P",
+      "P",
+      "I",
+      "B",
+      "C",
+      "F"
+    ],
+    [
+      "E",
+      "C",
+      "E",
+      "D",
+      "R",
+      "F",
+      "A",
+      "F"
+    ],
+    [
+      "B",
+      "R",
+      "I",
+      "N",
+      "F",
+      "A",
       "R",
       "O"
     ],
     [
-      "O",
-      "I",
-      "T",
+      "A",
+      "C",
+      "A",
       "E",
+      "C",
+      "A",
+      "I",
+      "C"
+    ],
+    [
       "A",
       "T",
-      "Y",
-      "N"
+      "I",
+      "R",
+      "T",
+      "S",
+      "R",
+      "E"
+    ],
+    [
+      "F",
+      "E",
+      "E",
+      "R",
+      "O",
+      "A",
+      "S",
+      "T"
     ]
   ],
   "answers": [
-    "MYTHICWORLD",
-    "MYTHICAL",
-    "GODDESS",
-    "HEROINE",
-    "MONSTER",
-    "CEREMONY",
-    "TAPESTRY"
+    "COFFEEBAR",
+    "CAFETERIA",
+    "ROASTER",
+    "COFFEECUP",
+    "BARISTA",
+    "CAFFEINE",
+    "DRIPPER"
   ],
-  "spangram": "MYTHICWORLD"
+  "spangram": "COFFEEBAR"
 };
