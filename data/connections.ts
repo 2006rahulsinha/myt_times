@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "BREWING METHODS",
+      "name": "GENRES",
       "color": "yellow",
       "words": [
-        "ESPRESSO",
-        "FRENCH PRESS",
-        "POUR OVER",
-        "AEROPRESS"
+        "ROCK",
+        "JAZZ",
+        "BLUES",
+        "HIPHOP"
       ]
     },
     {
-      "name": "COFFEEHOUSE ROLES",
+      "name": "INSTRUMENTS",
       "color": "green",
       "words": [
-        "BARISTA",
-        "ROASTER",
-        "TASTER",
-        "GRINDER"
+        "GUITAR",
+        "VIOLIN",
+        "TRUMPET",
+        "DRUMS"
       ]
     },
     {
-      "name": "FLAVOR NOTES",
+      "name": "NOTATION TERMS",
       "color": "blue",
       "words": [
-        "CHOCOLATE",
-        "CITRUS",
-        "CARAMEL",
-        "BERRY"
+        "CLEF",
+        "TEMPO",
+        "KEY",
+        "REST"
       ]
     },
     {
-      "name": "WORLD COFFEE STYLES",
+      "name": "COMPOSERS",
       "color": "purple",
       "words": [
-        "TURKISH COFFEE",
-        "ITALIAN CAPPUCCINO",
-        "ETHIOPIAN BUNA",
-        "JAPANESE ICED"
+        "BACH",
+        "MOZART",
+        "BEETHOVEN",
+        "TCHAIKOVSKY"
       ]
     }
   ]

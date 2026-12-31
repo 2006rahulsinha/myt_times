@@ -1,85 +1,84 @@
 export const strandsData = {
-  "themeClue": "Sip, savor, repeat",
+  "themeClue": "Musical threads to untangle",
   "grid": [
     [
-      "F",
-      "F",
-      "E",
+      "A",
+      "T",
+      "A",
       "R",
-      "P",
-      "U",
+      "M",
+      "O",
+      "N",
+      "I"
+    ],
+    [
       "E",
+      "H",
+      "M",
+      "T",
+      "A",
+      "E",
+      "B",
       "E"
     ],
     [
-      "O",
-      "E",
-      "P",
-      "P",
-      "I",
       "B",
-      "C",
-      "F"
+      "A",
+      "K",
+      "A",
+      "S",
+      "E",
+      "L",
+      "S"
     ],
     [
-      "E",
       "C",
       "E",
-      "D",
-      "R",
-      "F",
-      "A",
-      "F"
-    ],
-    [
       "B",
-      "R",
-      "I",
-      "N",
-      "F",
-      "A",
-      "R",
+      "S",
+      "M",
+      "T",
+      "S",
       "O"
     ],
     [
-      "A",
-      "C",
-      "A",
-      "E",
-      "C",
-      "A",
-      "I",
-      "C"
-    ],
-    [
-      "A",
-      "T",
       "I",
       "R",
-      "T",
+      "L",
+      "H",
+      "A",
       "S",
-      "R",
-      "E"
+      "I",
+      "D"
     ],
     [
-      "F",
+      "M",
+      "D",
+      "I",
+      "S",
+      "A",
+      "C",
+      "I",
+      "N"
+    ],
+    [
       "E",
-      "E",
-      "R",
+      "L",
       "O",
-      "A",
-      "S",
-      "T"
+      "N",
+      "E",
+      "R",
+      "M",
+      "O"
     ]
   ],
   "answers": [
-    "COFFEEBAR",
-    "CAFETERIA",
-    "ROASTER",
-    "COFFEECUP",
-    "BARISTA",
-    "CAFFEINE",
-    "DRIPPER"
+    "MELODICBEAT",
+    "HARMONIES",
+    "BEATMAKER",
+    "BASSLINES",
+    "HARMONICA",
+    "MELODISTS"
   ],
-  "spangram": "COFFEEBAR"
+  "spangram": "MELODICBEAT"
 };
