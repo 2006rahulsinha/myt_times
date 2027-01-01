@@ -1,43 +1,43 @@
 export const connectionsData = {
   "groups": [
     {
-      "name": "GENRES",
+      "name": "BREWING METHODS",
       "color": "yellow",
       "words": [
-        "ROCK",
-        "JAZZ",
-        "BLUES",
-        "HIPHOP"
+        "ESPRESSO",
+        "FRENCH PRESS",
+        "AEROPRESS",
+        "MOKA POT"
       ]
     },
     {
-      "name": "INSTRUMENTS",
+      "name": "COFFEE DRINKS",
       "color": "green",
       "words": [
-        "GUITAR",
-        "VIOLIN",
-        "TRUMPET",
-        "DRUMS"
+        "CAPPUCCINO",
+        "LATTE",
+        "MACCHIATO",
+        "FLAT WHITE"
       ]
     },
     {
-      "name": "NOTATION TERMS",
+      "name": "BEAN ORIGINS",
       "color": "blue",
       "words": [
-        "CLEF",
-        "TEMPO",
-        "KEY",
-        "REST"
+        "ETHIOPIA",
+        "COLOMBIA",
+        "GUATEMALA",
+        "SUMATRA"
       ]
     },
     {
-      "name": "COMPOSERS",
+      "name": "COFFEEHOUSE LINGO",
       "color": "purple",
       "words": [
-        "BACH",
-        "MOZART",
-        "BEETHOVEN",
-        "TCHAIKOVSKY"
+        "BARISTA",
+        "LATTE ART",
+        "SINGLE ORIGIN",
+        "THIRD WAVE"
       ]
     }
   ]
